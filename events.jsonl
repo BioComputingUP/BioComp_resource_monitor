@@ -408,3 +408,5 @@
 {"ts": "2026-11-27T22:15:29Z", "id": "ped--api", "event": "state_change", "from": "down", "to": "up", "code": 200, "reason": "ok", "error": null}
 {"ts": "2026-11-29T09:55:21Z", "id": "ped--api", "event": "state_change", "from": "up", "to": "down", "code": null, "reason": "read_timeout", "error": "HTTPSConnectionPool(host='deposition.proteinensemble.org', port=443): Read timed out. (read timeout=20)"}
 {"ts": "2026-11-29T11:15:31Z", "id": "ped--api", "event": "state_change", "from": "down", "to": "up", "code": 200, "reason": "ok", "error": null}
+{"ts": "2026-11-30T09:35:22Z", "id": "dome-registry--api", "event": "state_change", "from": "up", "to": "down", "code": 503, "reason": "http_503", "error": null}
+{"ts": "2026-11-30T10:34:29Z", "id": "dome-registry--api", "event": "state_change", "from": "down", "to": "up", "code": 200, "reason": "ok", "error": null}
