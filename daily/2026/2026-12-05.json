@@ -1,0 +1,665 @@
+{
+ "date": "2026-12-05",
+ "interval_minutes": 20,
+ "runs": 82,
+ "first_run": "2026-12-05T00:10:22Z",
+ "last_run": "2026-12-05T23:15:30Z",
+ "resources": {
+  "disprot": {
+   "checks": 82,
+   "up": 82,
+   "challenged": 0,
+   "down": 0,
+   "latency_sum_ms": 60541,
+   "latency_hist": [
+    0,
+    7,
+    67,
+    8,
+    0,
+    0,
+    0
+   ]
+  },
+  "disprot--api": {
+   "checks": 82,
+   "up": 82,
+   "challenged": 0,
+   "down": 0,
+   "latency_sum_ms": 61401,
+   "latency_hist": [
+    0,
+    8,
+    65,
+    9,
+    0,
+    0,
+    0
+   ]
+  },
+  "mobidb": {
+   "checks": 82,
+   "up": 82,
+   "challenged": 0,
+   "down": 0,
+   "latency_sum_ms": 64174,
+   "latency_hist": [
+    0,
+    7,
+    67,
+    5,
+    3,
+    0,
+    0
+   ]
+  },
+  "mobidb--api": {
+   "checks": 82,
+   "up": 82,
+   "challenged": 0,
+   "down": 0,
+   "latency_sum_ms": 77394,
+   "latency_hist": [
+    0,
+    0,
+    66,
+    13,
+    3,
+    0,
+    0
+   ]
+  },
+  "repeatsdb": {
+   "checks": 82,
+   "up": 82,
+   "challenged": 0,
+   "down": 0,
+   "latency_sum_ms": 57053,
+   "latency_hist": [
+    0,
+    7,
+    71,
+    4,
+    0,
+    0,
+    0
+   ]
+  },
+  "repeatsdb--api": {
+   "checks": 82,
+   "up": 82,
+   "challenged": 0,
+   "down": 0,
+   "latency_sum_ms": 110024,
+   "latency_hist": [
+    0,
+    0,
+    1,
+    81,
+    0,
+    0,
+    0
+   ]
+  },
+  "ped": {
+   "checks": 82,
+   "up": 82,
+   "challenged": 0,
+   "down": 0,
+   "latency_sum_ms": 55651,
+   "latency_hist": [
+    0,
+    8,
+    72,
+    2,
+    0,
+    0,
+    0
+   ]
+  },
+  "ped--api": {
+   "checks": 82,
+   "up": 82,
+   "challenged": 0,
+   "down": 0,
+   "latency_sum_ms": 160165,
+   "latency_hist": [
+    0,
+    0,
+    0,
+    59,
+    23,
+    0,
+    0
+   ]
+  },
+  "fuzdb": {
+   "checks": 82,
+   "up": 82,
+   "challenged": 0,
+   "down": 0,
+   "latency_sum_ms": 57892,
+   "latency_hist": [
+    0,
+    8,
+    70,
+    4,
+    0,
+    0,
+    0
+   ]
+  },
+  "fuzdb--api": {
+   "checks": 82,
+   "up": 82,
+   "challenged": 0,
+   "down": 0,
+   "latency_sum_ms": 58274,
+   "latency_hist": [
+    0,
+    7,
+    71,
+    4,
+    0,
+    0,
+    0
+   ]
+  },
+  "apicuron": {
+   "checks": 82,
+   "up": 82,
+   "challenged": 0,
+   "down": 0,
+   "latency_sum_ms": 61376,
+   "latency_hist": [
+    0,
+    6,
+    69,
+    6,
+    1,
+    0,
+    0
+   ]
+  },
+  "apicuron--api": {
+   "checks": 82,
+   "up": 82,
+   "challenged": 0,
+   "down": 0,
+   "latency_sum_ms": 62525,
+   "latency_hist": [
+    0,
+    5,
+    69,
+    7,
+    1,
+    0,
+    0
+   ]
+  },
+  "caid": {
+   "checks": 82,
+   "up": 82,
+   "challenged": 0,
+   "down": 0,
+   "latency_sum_ms": 57998,
+   "latency_hist": [
+    0,
+    7,
+    72,
+    2,
+    1,
+    0,
+    0
+   ]
+  },
+  "caid--api": {
+   "checks": 82,
+   "up": 82,
+   "challenged": 0,
+   "down": 0,
+   "latency_sum_ms": 64626,
+   "latency_hist": [
+    0,
+    0,
+    79,
+    2,
+    1,
+    0,
+    0
+   ]
+  },
+  "idpcentral": {
+   "checks": 82,
+   "up": 82,
+   "challenged": 0,
+   "down": 0,
+   "latency_sum_ms": 167204,
+   "latency_hist": [
+    0,
+    0,
+    0,
+    44,
+    36,
+    2,
+    0
+   ]
+  },
+  "phytotypedb": {
+   "checks": 82,
+   "up": 82,
+   "challenged": 0,
+   "down": 0,
+   "latency_sum_ms": 53815,
+   "latency_hist": [
+    0,
+    13,
+    64,
+    5,
+    0,
+    0,
+    0
+   ]
+  },
+  "vhldb": {
+   "checks": 82,
+   "up": 82,
+   "challenged": 0,
+   "down": 0,
+   "latency_sum_ms": 56997,
+   "latency_hist": [
+    0,
+    7,
+    71,
+    4,
+    0,
+    0,
+    0
+   ]
+  },
+  "ring": {
+   "checks": 82,
+   "up": 82,
+   "challenged": 0,
+   "down": 0,
+   "latency_sum_ms": 64895,
+   "latency_hist": [
+    0,
+    0,
+    76,
+    5,
+    1,
+    0,
+    0
+   ]
+  },
+  "fuzdrop": {
+   "checks": 82,
+   "up": 82,
+   "challenged": 0,
+   "down": 0,
+   "latency_sum_ms": 66750,
+   "latency_hist": [
+    0,
+    5,
+    65,
+    12,
+    0,
+    0,
+    0
+   ]
+  },
+  "fuzpred": {
+   "checks": 82,
+   "up": 82,
+   "challenged": 0,
+   "down": 0,
+   "latency_sum_ms": 66327,
+   "latency_hist": [
+    0,
+    4,
+    67,
+    11,
+    0,
+    0,
+    0
+   ]
+  },
+  "inga": {
+   "checks": 82,
+   "up": 82,
+   "challenged": 0,
+   "down": 0,
+   "latency_sum_ms": 65819,
+   "latency_hist": [
+    0,
+    6,
+    64,
+    12,
+    0,
+    0,
+    0
+   ]
+  },
+  "bluues-bup": {
+   "checks": 82,
+   "up": 82,
+   "challenged": 0,
+   "down": 0,
+   "latency_sum_ms": 64428,
+   "latency_hist": [
+    0,
+    0,
+    75,
+    6,
+    1,
+    0,
+    0
+   ]
+  },
+  "pasta": {
+   "checks": 82,
+   "up": 82,
+   "challenged": 0,
+   "down": 0,
+   "latency_sum_ms": 61105,
+   "latency_hist": [
+    0,
+    0,
+    78,
+    4,
+    0,
+    0,
+    0
+   ]
+  },
+  "biocomputingup": {
+   "checks": 82,
+   "up": 82,
+   "challenged": 0,
+   "down": 0,
+   "latency_sum_ms": 156947,
+   "latency_hist": [
+    0,
+    0,
+    8,
+    44,
+    30,
+    0,
+    0
+   ]
+  },
+  "nto-registry": {
+   "checks": 82,
+   "up": 82,
+   "challenged": 0,
+   "down": 0,
+   "latency_sum_ms": 28679,
+   "latency_hist": [
+    14,
+    60,
+    8,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "dome-ml": {
+   "checks": 82,
+   "up": 82,
+   "challenged": 0,
+   "down": 0,
+   "latency_sum_ms": 54830,
+   "latency_hist": [
+    0,
+    9,
+    71,
+    1,
+    1,
+    0,
+    0
+   ]
+  },
+  "dome-registry": {
+   "checks": 82,
+   "up": 82,
+   "challenged": 0,
+   "down": 0,
+   "latency_sum_ms": 51760,
+   "latency_hist": [
+    0,
+    12,
+    70,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "dome-registry--api": {
+   "checks": 82,
+   "up": 82,
+   "challenged": 0,
+   "down": 0,
+   "latency_sum_ms": 55505,
+   "latency_hist": [
+    0,
+    3,
+    79,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "dome-copilot": {
+   "checks": 82,
+   "up": 82,
+   "challenged": 0,
+   "down": 0,
+   "latency_sum_ms": 52129,
+   "latency_hist": [
+    0,
+    8,
+    74,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "osai": {
+   "checks": 82,
+   "up": 82,
+   "challenged": 0,
+   "down": 0,
+   "latency_sum_ms": 54061,
+   "latency_hist": [
+    0,
+    14,
+    66,
+    1,
+    1,
+    0,
+    0
+   ]
+  },
+  "dome-observatory": {
+   "checks": 82,
+   "up": 82,
+   "challenged": 0,
+   "down": 0,
+   "latency_sum_ms": 54684,
+   "latency_hist": [
+    0,
+    12,
+    66,
+    3,
+    1,
+    0,
+    0
+   ]
+  },
+  "align2": {
+   "checks": 82,
+   "up": 82,
+   "challenged": 0,
+   "down": 0,
+   "latency_sum_ms": 119120,
+   "latency_hist": [
+    0,
+    5,
+    11,
+    61,
+    5,
+    0,
+    0
+   ]
+  },
+  "bluues": {
+   "checks": 82,
+   "up": 82,
+   "challenged": 0,
+   "down": 0,
+   "latency_sum_ms": 264889,
+   "latency_hist": [
+    0,
+    0,
+    0,
+    9,
+    71,
+    2,
+    0
+   ]
+  },
+  "fells": {
+   "checks": 82,
+   "up": 82,
+   "challenged": 0,
+   "down": 0,
+   "latency_sum_ms": 120950,
+   "latency_hist": [
+    0,
+    3,
+    8,
+    67,
+    4,
+    0,
+    0
+   ]
+  },
+  "fells--api": {
+   "checks": 82,
+   "up": 82,
+   "challenged": 0,
+   "down": 0,
+   "latency_sum_ms": 111918,
+   "latency_hist": [
+    0,
+    4,
+    16,
+    59,
+    3,
+    0,
+    0
+   ]
+  },
+  "neemo": {
+   "checks": 82,
+   "up": 82,
+   "challenged": 0,
+   "down": 0,
+   "latency_sum_ms": 112126,
+   "latency_hist": [
+    0,
+    4,
+    15,
+    58,
+    5,
+    0,
+    0
+   ]
+  },
+  "pasta2": {
+   "checks": 82,
+   "up": 82,
+   "challenged": 0,
+   "down": 0,
+   "latency_sum_ms": 261597,
+   "latency_hist": [
+    0,
+    0,
+    0,
+    9,
+    70,
+    3,
+    0
+   ]
+  },
+  "raphael": {
+   "checks": 82,
+   "up": 82,
+   "challenged": 0,
+   "down": 0,
+   "latency_sum_ms": 106371,
+   "latency_hist": [
+    0,
+    9,
+    14,
+    57,
+    2,
+    0,
+    0
+   ]
+  },
+  "repeatsdb-lite": {
+   "checks": 82,
+   "up": 82,
+   "challenged": 0,
+   "down": 0,
+   "latency_sum_ms": 103562,
+   "latency_hist": [
+    0,
+    8,
+    17,
+    54,
+    3,
+    0,
+    0
+   ]
+  },
+  "rubi": {
+   "checks": 82,
+   "up": 82,
+   "challenged": 0,
+   "down": 0,
+   "latency_sum_ms": 113794,
+   "latency_hist": [
+    0,
+    4,
+    19,
+    55,
+    4,
+    0,
+    0
+   ]
+  },
+  "soda": {
+   "checks": 82,
+   "up": 82,
+   "challenged": 0,
+   "down": 0,
+   "latency_sum_ms": 99476,
+   "latency_hist": [
+    0,
+    11,
+    15,
+    53,
+    3,
+    0,
+    0
+   ]
+  }
+ }
+}
