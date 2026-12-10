@@ -570,3 +570,10 @@
 {"ts": "2026-12-09T08:55:26Z", "id": "dome-copilot", "event": "state_change", "from": "down", "to": "up", "code": 200, "reason": "ok", "error": null}
 {"ts": "2026-12-09T08:55:26Z", "id": "osai", "event": "state_change", "from": "down", "to": "up", "code": 200, "reason": "ok", "error": null}
 {"ts": "2026-12-09T08:55:26Z", "id": "dome-observatory", "event": "state_change", "from": "down", "to": "up", "code": 200, "reason": "ok", "error": null}
+{"ts": "2026-12-10T12:55:26Z", "id": "biocomputingup", "event": "state_change", "from": "up", "to": "down", "code": null, "reason": "read_timeout", "error": "HTTPSConnectionPool(host='biocomputingup.it', port=443): Read timed out. (read timeout=20)"}
+{"ts": "2026-12-10T12:55:26Z", "id": "bluues", "event": "state_change", "from": "up", "to": "down", "code": null, "reason": "read_timeout", "error": "HTTPSConnectionPool(host='biocomputingup.it', port=443): Read timed out. (read timeout=20)"}
+{"ts": "2026-12-10T13:15:31Z", "id": "bluues", "event": "down_reason_changed", "from": "read_timeout", "to": "http_502", "code": 502, "reason": "http_502", "error": null}
+{"ts": "2026-12-10T13:15:31Z", "id": "pasta2", "event": "state_change", "from": "up", "to": "down", "code": null, "reason": "read_timeout", "error": "HTTPSConnectionPool(host='biocomputingup.it', port=443): Read timed out. (read timeout=20)"}
+{"ts": "2026-12-10T13:35:35Z", "id": "biocomputingup", "event": "state_change", "from": "down", "to": "up", "code": 200, "reason": "ok", "error": null}
+{"ts": "2026-12-10T13:35:35Z", "id": "bluues", "event": "state_change", "from": "down", "to": "up", "code": 200, "reason": "ok", "error": null}
+{"ts": "2026-12-10T13:35:35Z", "id": "pasta2", "event": "state_change", "from": "down", "to": "up", "code": 200, "reason": "ok", "error": null}
