@@ -7,9 +7,9 @@
 | | |
 |---|---|
 | **Monitored** | 32 websites and 9 APIs — every one, every 20 minutes, continuously |
-| **Last check** | 2026-12-10T23:55:26Z (0 min ago) |
-| **Runs in the last 24 h** | 77 of a target 72 |
-| **Checks recorded** | 3264 runs since monitoring began |
+| **Last check** | 2026-12-11T23:55:25Z (0 min ago) |
+| **Runs in the last 24 h** | 78 of a target 72 |
+| **Checks recorded** | 3342 runs since monitoring began |
 | **Runs on** | [GitHub Actions → monitor-check](https://github.com/BioComputingUP/BioComp_resource_monitor/actions/workflows/monitor-check.yml) |
 | **Visual dashboard** | https://biocomputingup.github.io/BioComp_resource_monitor/ |
 
@@ -30,16 +30,16 @@ An API counts as up only when it answers 2xx with JSON that matches its `api.exp
 | Resource | Repository | Last push | Activity | Head commit |
 |---|---|---|---|---|
 | MobiDB | [BioComputingUP/mobidb-ui](https://github.com/BioComputingUP/mobidb-ui) | — (never) | ⚪ unknown ⚠️ 404: repository not found or private; the token cannot read it (set the ACTIVITY_TOKEN secret) | — |
-| PED | [BioComputingUP/ped5-ui](https://github.com/BioComputingUP/ped5-ui) `main` | 2026-09-07T12:26:09Z (94 days ago) | 🔴 quiet (≥30 d) | [`40b2996`](https://github.com/BioComputingUP/ped5-ui/commit/40b2996038ee81412725d4737d6e4d3f67f287a3) Test local configuration — Ivan Mičetić, 2026-09-07 |
-| APICURON | [BioComputingUP/apicuron](https://github.com/BioComputingUP/apicuron) `master` | 2026-12-10T09:19:23Z (14 h ago) | 🟢 active (<7 d) | [`351c2a1`](https://github.com/BioComputingUP/apicuron/commit/351c2a1497bcbe870eb12cfcab49ee021e04b33c) Merge pull request #38 from BioComputingUP/hotfix/contributor-stat-dates — Mehdi Zoubiri, 2026-12-10 |
+| PED | [BioComputingUP/ped5-ui](https://github.com/BioComputingUP/ped5-ui) `main` | 2026-09-07T12:26:09Z (95 days ago) | 🔴 quiet (≥30 d) | [`40b2996`](https://github.com/BioComputingUP/ped5-ui/commit/40b2996038ee81412725d4737d6e4d3f67f287a3) Test local configuration — Ivan Mičetić, 2026-09-07 |
+| APICURON | [BioComputingUP/apicuron](https://github.com/BioComputingUP/apicuron) `master` | 2026-12-11T13:02:31Z (10 h ago) | 🟢 active (<7 d) | [`351c2a1`](https://github.com/BioComputingUP/apicuron/commit/351c2a1497bcbe870eb12cfcab49ee021e04b33c) Merge pull request #38 from BioComputingUP/hotfix/contributor-stat-dates — Mehdi Zoubiri, 2026-12-10 |
 | RING | [BioComputingUP/ring-ui](https://github.com/BioComputingUP/ring-ui) | — (never) | ⚪ unknown ⚠️ 404: repository not found or private; the token cannot read it (set the ACTIVITY_TOKEN secret) | — |
 | BioComputing UP website | [BioComputingUP/bup-ui](https://github.com/BioComputingUP/bup-ui) | — (never) | ⚪ unknown ⚠️ 404: repository not found or private; the token cannot read it (set the ACTIVITY_TOKEN secret) | — |
-| NTO Registry | [BioComputingUP/nto-registry](https://github.com/BioComputingUP/nto-registry) `main` | 2026-10-22T15:37:29Z (49 days ago) | 🔴 quiet (≥30 d) | [`9057881`](https://github.com/BioComputingUP/nto-registry/commit/90578813a42b509c956b8ddfe0a72f05351166fd) Security: update site dependencies to clear npm audit advisories — Gavin Farrell, 2026-10-22 |
+| NTO Registry | [BioComputingUP/nto-registry](https://github.com/BioComputingUP/nto-registry) `main` | 2026-10-22T15:37:29Z (50 days ago) | 🔴 quiet (≥30 d) | [`9057881`](https://github.com/BioComputingUP/nto-registry/commit/90578813a42b509c956b8ddfe0a72f05351166fd) Security: update site dependencies to clear npm audit advisories — Gavin Farrell, 2026-10-22 |
 | DOME-ML website | [BioComputingUP/dome-ml-ui](https://github.com/BioComputingUP/dome-ml-ui) | — (never) | ⚪ unknown ⚠️ 404: repository not found or private; the token cannot read it (set the ACTIVITY_TOKEN secret) | — |
-| DOME Registry | [BioComputingUP/dome-registry](https://github.com/BioComputingUP/dome-registry) `main` | 2026-07-29T13:14:04Z (134 days ago) | 🔴 quiet (≥30 d) | [`4978003`](https://github.com/BioComputingUP/dome-registry/commit/4978003db56b9a36bc078689ceb4bf51679be708) Add dome 2.0 schema + Logo modification — abdelghaniomar, 2026-07-29 |
-| DOME Copilot | [IFCA-Advanced-Computing/dome-copilot](https://github.com/IFCA-Advanced-Computing/dome-copilot) `master` | 2026-03-30T11:32:42Z (255 days ago) | 🔴 quiet (≥30 d) ⚠️ API error, showing last known | [`e157c7b`](https://github.com/IFCA-Advanced-Computing/dome-copilot/commit/e157c7b56b2ef326dd9b3523b270591ba65a3542) feat: make the model names configurable — Ignacio Heredia, 2026-03-30 |
+| DOME Registry | [BioComputingUP/dome-registry](https://github.com/BioComputingUP/dome-registry) `main` | 2026-07-29T13:14:04Z (135 days ago) | 🔴 quiet (≥30 d) | [`4978003`](https://github.com/BioComputingUP/dome-registry/commit/4978003db56b9a36bc078689ceb4bf51679be708) Add dome 2.0 schema + Logo modification — abdelghaniomar, 2026-07-29 |
+| DOME Copilot | [IFCA-Advanced-Computing/dome-copilot](https://github.com/IFCA-Advanced-Computing/dome-copilot) `master` | 2026-03-30T11:32:42Z (256 days ago) | 🔴 quiet (≥30 d) ⚠️ API error, showing last known | [`e157c7b`](https://github.com/IFCA-Advanced-Computing/dome-copilot/commit/e157c7b56b2ef326dd9b3523b270591ba65a3542) feat: make the model names configurable — Ignacio Heredia, 2026-03-30 |
 | OSAI | [BioComputingUP/dome-ml-osai-ui](https://github.com/BioComputingUP/dome-ml-osai-ui) | — (never) | ⚪ unknown ⚠️ 404: repository not found or private; the token cannot read it (set the ACTIVITY_TOKEN secret) | — |
-| DOME Observatory | [BioComputingUP/dome-ml-observatory](https://github.com/BioComputingUP/dome-ml-observatory) `main` | 2026-12-09T10:18:37Z (37 h ago) | 🟢 active (<7 d) | [`c04648a`](https://github.com/BioComputingUP/dome-ml-observatory/commit/c04648aa1127b583b2f39acf19b9e7c3e3aa84df) UI: keep the search input inside its pill — gavinfarrell, 2026-12-09 |
+| DOME Observatory | [BioComputingUP/dome-ml-observatory](https://github.com/BioComputingUP/dome-ml-observatory) `main` | 2026-12-09T10:18:37Z (2 days ago) | 🟢 active (<7 d) | [`c04648a`](https://github.com/BioComputingUP/dome-ml-observatory/commit/c04648aa1127b583b2f39acf19b9e7c3e3aa84df) UI: keep the search input inside its pill — gavinfarrell, 2026-12-09 |
 
 ---
 
@@ -59,7 +59,7 @@ None.
 
 | Resource | 30d uptime | 30d coverage | Down checks |
 |---|---|---|---|
-| [PED API](https://deposition.proteinensemble.org/api/entries/PED00001) | 98.75% | 100.00% | 31 |
+| [PED API](https://deposition.proteinensemble.org/api/entries/PED00001) | 98.79% | 100.00% | 30 |
 
 ---
 
@@ -70,46 +70,46 @@ All 32 websites and 9 APIs, sorted by name. Sortable and searchable on the [dash
 | Resource | State | Today | 7d | 30d | 90d | 365d | Coverage 30d | p95 30d |
 |---|---|---|---|---|---|---|---|---|
 | [Align2](http://old.protein.bio.unipd.it/align2/) | 🟢 up | 100.00% | 99.82% | 99.92% | 99.94% | 99.94% | 100.00% | ≤5000 ms |
-| [APICURON](https://apicuron.org/) | 🟢 up | 100.00% | 97.71% | 99.28% | 99.42% | 99.42% | 100.00% | ≤2000 ms |
-| [APICURON API](https://apicuron.org/api/home) | 🟢 up | 100.00% | 97.71% | 99.24% | 99.39% | 99.39% | 100.00% | ≤2000 ms |
-| [BioComputing UP website](https://biocomputingup.it/) | 🟢 up | 97.40% | 99.47% | 99.76% | 99.48% | 99.48% | 100.00% | ≤5000 ms |
-| [BLUUES](https://bluues.biocomputingup.it/) | 🟢 up | 100.00% | 97.71% | 99.32% | 99.45% | 99.45% | 100.00% | ≤2000 ms |
-| [BLUUES](http://old.protein.bio.unipd.it/bluues/) | 🟢 up | 97.40% | 99.30% | 99.76% | 99.82% | 99.82% | 100.00% | ≤5000 ms |
-| [CAID](https://caid.idpcentral.org/) | 🟢 up | 100.00% | 97.71% | 99.36% | 99.48% | 99.48% | 100.00% | ≤2000 ms |
-| [CAID API](https://caid.idpcentral.org/dataset-repository/api/dataset/) | 🟢 up | 100.00% | 97.71% | 99.28% | 99.42% | 99.42% | 100.00% | ≤2000 ms |
-| [DisProt](https://disprot.org/) | 🟢 up | 100.00% | 97.54% | 99.28% | 99.42% | 99.42% | 100.00% | ≤2000 ms |
-| [DisProt API](https://disprot.org/api/DP00003) | 🟢 up | 100.00% | 97.71% | 99.15% | 99.33% | 99.33% | 100.00% | ≤2000 ms |
-| [DOME Copilot](https://copilot.dome-ml.org/) | 🟢 up | 100.00% | 97.71% | 99.36% | 96.26% | 96.26% | 100.00% | ≤1000 ms |
-| [DOME Observatory](https://observatory.dome-ml.org/) | 🟢 up | 100.00% | 97.71% | 99.36% | 99.48% | 99.48% | 100.00% | ≤2000 ms |
-| [DOME Registry](https://registry.dome-ml.org/) | 🟢 up | 100.00% | 97.71% | 99.24% | 99.39% | 99.39% | 100.00% | ≤2000 ms |
-| [DOME Registry API](https://registry.dome-ml.org/api/review?skip=0&limit=1) | 🟢 up | 100.00% | 97.71% | 99.20% | 99.36% | 99.36% | 100.00% | ≤2000 ms |
-| [DOME-ML website](https://dome-ml.org/) | 🟢 up | 100.00% | 97.54% | 99.28% | 99.42% | 99.42% | 100.00% | ≤2000 ms |
-| [FELLS](http://old.protein.bio.unipd.it/fells/) | 🟢 up | 100.00% | 99.82% | 99.96% | 99.97% | 99.97% | 100.00% | ≤5000 ms |
+| [APICURON](https://apicuron.org/) | 🟢 up | 100.00% | 97.70% | 99.31% | 99.43% | 99.43% | 100.00% | ≤2000 ms |
+| [APICURON API](https://apicuron.org/api/home) | 🟢 up | 100.00% | 97.70% | 99.27% | 99.40% | 99.40% | 100.00% | ≤2000 ms |
+| [BioComputing UP website](https://biocomputingup.it/) | 🟢 up | 100.00% | 99.47% | 99.76% | 99.49% | 99.49% | 100.00% | ≤5000 ms |
+| [BLUUES](https://bluues.biocomputingup.it/) | 🟢 up | 100.00% | 97.70% | 99.35% | 99.46% | 99.46% | 100.00% | ≤2000 ms |
+| [BLUUES](http://old.protein.bio.unipd.it/bluues/) | 🟢 up | 100.00% | 99.29% | 99.76% | 99.82% | 99.82% | 100.00% | ≤5000 ms |
+| [CAID](https://caid.idpcentral.org/) | 🟢 up | 100.00% | 97.70% | 99.39% | 99.49% | 99.49% | 100.00% | ≤2000 ms |
+| [CAID API](https://caid.idpcentral.org/dataset-repository/api/dataset/) | 🟢 up | 100.00% | 97.70% | 99.31% | 99.43% | 99.43% | 100.00% | ≤2000 ms |
+| [DisProt](https://disprot.org/) | 🟢 up | 100.00% | 97.52% | 99.31% | 99.43% | 99.43% | 100.00% | ≤2000 ms |
+| [DisProt API](https://disprot.org/api/DP00003) | 🟢 up | 100.00% | 97.70% | 99.19% | 99.34% | 99.34% | 100.00% | ≤2000 ms |
+| [DOME Copilot](https://copilot.dome-ml.org/) | 🟢 up | 100.00% | 97.70% | 99.35% | 96.35% | 96.35% | 100.00% | ≤1000 ms |
+| [DOME Observatory](https://observatory.dome-ml.org/) | 🟢 up | 100.00% | 97.70% | 99.35% | 99.49% | 99.49% | 100.00% | ≤2000 ms |
+| [DOME Registry](https://registry.dome-ml.org/) | 🟢 up | 100.00% | 97.70% | 99.23% | 99.40% | 99.40% | 100.00% | ≤2000 ms |
+| [DOME Registry API](https://registry.dome-ml.org/api/review?skip=0&limit=1) | 🟢 up | 100.00% | 97.70% | 99.19% | 99.37% | 99.37% | 100.00% | ≤2000 ms |
+| [DOME-ML website](https://dome-ml.org/) | 🟢 up | 100.00% | 97.52% | 99.31% | 99.43% | 99.43% | 100.00% | ≤2000 ms |
+| [FELLS](http://old.protein.bio.unipd.it/fells/) | 🟢 up | 100.00% | 99.82% | 99.96% | 99.97% | 99.97% | 100.00% | ≤2000 ms |
 | [FELLS API](http://old.protein.bio.unipd.it/fellsws/status/123456789012345678901234) | 🟢 up | 100.00% | 99.82% | 99.94% | 99.94% | 99.94% | 100.00% | ≤2000 ms |
-| [FuzDB](https://fuzdb.org/) | 🟢 up | 100.00% | 97.71% | 99.36% | 99.48% | 99.48% | 100.00% | ≤2000 ms |
-| [FuzDB API](https://fuzdb.org/api/entries?entry_id=FC00001) | 🟢 up | 100.00% | 97.71% | 99.36% | 99.48% | 99.48% | 100.00% | ≤2000 ms |
-| [FuzDrop](https://fuzdrop.bio.unipd.it/) | 🟢 up | 100.00% | 97.71% | 99.28% | 99.42% | 99.42% | 100.00% | ≤2000 ms |
-| [FuzPred](https://fuzpred.bio.unipd.it/predictor) | 🟢 up | 100.00% | 97.71% | 99.28% | 99.42% | 99.42% | 100.00% | ≤2000 ms |
-| [IDPcentral](https://idpcentral.org/) | 🟢 up | 100.00% | 97.71% | 99.28% | 99.36% | 99.36% | 100.00% | ≤5000 ms |
-| [INGA](https://inga.bio.unipd.it/) | 🟢 up | 100.00% | 97.71% | 99.24% | 99.39% | 99.39% | 100.00% | ≤2000 ms |
-| [MobiDB](https://mobidb.org/) | 🟢 up | 100.00% | 97.54% | 99.32% | 99.45% | 99.45% | 100.00% | ≤2000 ms |
-| [MobiDB API](https://mobidb.org/api/download?acc=P04637&format=json) | 🟢 up | 100.00% | 97.71% | 99.32% | 99.45% | 99.45% | 100.00% | ≤2000 ms |
+| [FuzDB](https://fuzdb.org/) | 🟢 up | 100.00% | 97.70% | 99.39% | 99.49% | 99.49% | 100.00% | ≤2000 ms |
+| [FuzDB API](https://fuzdb.org/api/entries?entry_id=FC00001) | 🟢 up | 100.00% | 97.70% | 99.39% | 99.49% | 99.49% | 100.00% | ≤2000 ms |
+| [FuzDrop](https://fuzdrop.bio.unipd.it/) | 🟢 up | 100.00% | 97.70% | 99.31% | 99.43% | 99.43% | 100.00% | ≤2000 ms |
+| [FuzPred](https://fuzpred.bio.unipd.it/predictor) | 🟢 up | 100.00% | 97.70% | 99.31% | 99.43% | 99.43% | 100.00% | ≤2000 ms |
+| [IDPcentral](https://idpcentral.org/) | 🟢 up | 100.00% | 97.70% | 99.31% | 99.37% | 99.37% | 100.00% | ≤5000 ms |
+| [INGA](https://inga.bio.unipd.it/) | 🟢 up | 100.00% | 97.70% | 99.27% | 99.40% | 99.40% | 100.00% | ≤2000 ms |
+| [MobiDB](https://mobidb.org/) | 🟢 up | 100.00% | 97.52% | 99.35% | 99.46% | 99.46% | 100.00% | ≤2000 ms |
+| [MobiDB API](https://mobidb.org/api/download?acc=P04637&format=json) | 🟢 up | 100.00% | 97.70% | 99.35% | 99.46% | 99.46% | 100.00% | ≤2000 ms |
 | [NEEMO](http://old.protein.bio.unipd.it/neemo/) | 🟢 up | 100.00% | 99.82% | 99.92% | 99.94% | 99.94% | 100.00% | ≤2000 ms |
 | [NTO Registry](https://nto-registry.org/) | 🟢 up | 100.00% | 100.00% | 100.00% | 100.00% | 100.00% | 100.00% | ≤1000 ms |
-| [OSAI](https://osai.dome-ml.org/) | 🟢 up | 100.00% | 97.71% | 99.36% | 99.48% | 99.48% | 100.00% | ≤2000 ms |
-| [PASTA](https://pasta.biocomputingup.it/) | 🟢 up | 100.00% | 97.71% | 99.32% | 99.45% | 99.45% | 100.00% | ≤2000 ms |
-| [PASTA 2.0](http://old.protein.bio.unipd.it/pasta2/) | 🟢 up | 98.70% | 99.47% | 99.80% | 99.85% | 99.85% | 100.00% | ≤5000 ms |
-| [PED](https://proteinensemble.org/) | 🟢 up | 100.00% | 97.71% | 99.24% | 99.39% | 99.39% | 100.00% | ≤2000 ms |
-| [PED API](https://deposition.proteinensemble.org/api/entries/PED00001) | 🟢 up | 100.00% | 97.71% | 98.75% | 98.93% | 98.93% | 100.00% | ≤5000 ms |
-| [PhytotypeDB](http://phytotypedb.bio.unipd.it/) | 🟢 up | 100.00% | 97.71% | 99.48% | 99.60% | 99.60% | 100.00% | ≤2000 ms |
+| [OSAI](https://osai.dome-ml.org/) | 🟢 up | 100.00% | 97.70% | 99.35% | 99.49% | 99.49% | 100.00% | ≤2000 ms |
+| [PASTA](https://pasta.biocomputingup.it/) | 🟢 up | 100.00% | 97.70% | 99.35% | 99.46% | 99.46% | 100.00% | ≤2000 ms |
+| [PASTA 2.0](http://old.protein.bio.unipd.it/pasta2/) | 🟢 up | 100.00% | 99.47% | 99.80% | 99.85% | 99.85% | 100.00% | ≤5000 ms |
+| [PED](https://proteinensemble.org/) | 🟢 up | 100.00% | 97.70% | 99.27% | 99.40% | 99.40% | 100.00% | ≤2000 ms |
+| [PED API](https://deposition.proteinensemble.org/api/entries/PED00001) | 🟢 up | 100.00% | 97.70% | 98.79% | 98.95% | 98.95% | 100.00% | ≤5000 ms |
+| [PhytotypeDB](http://phytotypedb.bio.unipd.it/) | 🟢 up | 100.00% | 97.70% | 99.48% | 99.61% | 99.61% | 100.00% | ≤2000 ms |
 | [RAPHAEL](http://old.protein.bio.unipd.it/raphael/) | 🟢 up | 100.00% | 99.82% | 99.92% | 99.94% | 99.94% | 100.00% | ≤2000 ms |
-| [RepeatsDB](https://repeatsdb.org/) | 🟢 up | 100.00% | 97.71% | 99.20% | 98.68% | 98.68% | 100.00% | ≤2000 ms |
-| [RepeatsDB API](https://repeatsdb.org/api/production/annotations?skip=0&limit=1) | 🟢 up | 100.00% | 97.71% | 99.20% | 98.68% | 98.68% | 100.00% | ≤5000 ms |
+| [RepeatsDB](https://repeatsdb.org/) | 🟢 up | 100.00% | 97.70% | 99.31% | 98.71% | 98.71% | 100.00% | ≤2000 ms |
+| [RepeatsDB API](https://repeatsdb.org/api/production/annotations?skip=0&limit=1) | 🟢 up | 100.00% | 97.70% | 99.31% | 98.71% | 98.71% | 100.00% | ≤5000 ms |
 | [RepeatsDB-lite](http://old.protein.bio.unipd.it/repeatsdb-lite/) | 🟢 up | 100.00% | 99.82% | 99.96% | 99.97% | 99.97% | 100.00% | ≤2000 ms |
-| [RING](https://ring.biocomputingup.it/) | 🟢 up | 100.00% | 97.71% | 99.28% | 99.42% | 99.42% | 100.00% | ≤2000 ms |
+| [RING](https://ring.biocomputingup.it/) | 🟢 up | 100.00% | 97.70% | 99.31% | 99.43% | 99.43% | 100.00% | ≤2000 ms |
 | [RUBI](http://old.protein.bio.unipd.it/rubi/) | 🟢 up | 100.00% | 99.82% | 99.92% | 99.94% | 99.94% | 100.00% | ≤5000 ms |
 | [SODA](http://old.protein.bio.unipd.it/soda/) | 🟢 up | 100.00% | 99.82% | 99.96% | 99.97% | 99.97% | 100.00% | ≤2000 ms |
-| [VHLdb](https://vhldb.org/) | 🟢 up | 100.00% | 97.71% | 99.32% | 99.45% | 99.45% | 100.00% | ≤2000 ms |
+| [VHLdb](https://vhldb.org/) | 🟢 up | 100.00% | 97.70% | 99.35% | 99.46% | 99.46% | 100.00% | ≤2000 ms |
 
 ---
 
@@ -147,4 +147,4 @@ The newest entries from `events.jsonl`, the full audit trail of every state chan
 
 ---
 
-Generated by [monitor/scripts/summarize.py](https://github.com/BioComputingUP/BioComp_resource_monitor/blob/main/monitor/scripts/summarize.py) at **2026-12-10T23:55:35Z**, and rewritten after every check. Machine-readable: [summary.json](https://github.com/BioComputingUP/BioComp_resource_monitor/blob/monitor-data/summary.json).
+Generated by [monitor/scripts/summarize.py](https://github.com/BioComputingUP/BioComp_resource_monitor/blob/main/monitor/scripts/summarize.py) at **2026-12-11T23:55:35Z**, and rewritten after every check. Machine-readable: [summary.json](https://github.com/BioComputingUP/BioComp_resource_monitor/blob/monitor-data/summary.json).
