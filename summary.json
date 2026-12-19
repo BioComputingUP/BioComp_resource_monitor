@@ -1,103 +1,13 @@
 {
- "generated": "2026-12-18T23:55:47Z",
+ "generated": "2026-12-19T23:55:29Z",
  "interval_minutes": 20,
  "monitoring": {
-  "last_run": "2026-12-18T23:55:38Z",
+  "last_run": "2026-12-19T23:55:19Z",
   "minutes_since_last_run": 0,
-  "runs_total": 3913,
-  "runs_last_24h": 89,
+  "runs_total": 4006,
+  "runs_last_24h": 94,
   "expected_runs_24h": 72,
   "recent_runs": [
-   "2026-12-16T23:55:43Z",
-   "2026-12-17T00:15:26Z",
-   "2026-12-17T00:23:06Z",
-   "2026-12-17T00:35:20Z",
-   "2026-12-17T00:55:19Z",
-   "2026-12-17T01:01:45Z",
-   "2026-12-17T01:15:23Z",
-   "2026-12-17T01:35:24Z",
-   "2026-12-17T01:55:30Z",
-   "2026-12-17T01:57:25Z",
-   "2026-12-17T02:15:25Z",
-   "2026-12-17T02:17:41Z",
-   "2026-12-17T02:35:18Z",
-   "2026-12-17T02:55:17Z",
-   "2026-12-17T03:15:23Z",
-   "2026-12-17T03:35:19Z",
-   "2026-12-17T03:55:30Z",
-   "2026-12-17T04:15:27Z",
-   "2026-12-17T04:35:27Z",
-   "2026-12-17T04:55:19Z",
-   "2026-12-17T05:15:27Z",
-   "2026-12-17T05:35:30Z",
-   "2026-12-17T05:55:20Z",
-   "2026-12-17T06:15:20Z",
-   "2026-12-17T06:18:31Z",
-   "2026-12-17T06:35:24Z",
-   "2026-12-17T06:55:29Z",
-   "2026-12-17T07:15:23Z",
-   "2026-12-17T07:35:22Z",
-   "2026-12-17T07:44:50Z",
-   "2026-12-17T07:55:19Z",
-   "2026-12-17T08:05:29Z",
-   "2026-12-17T08:15:21Z",
-   "2026-12-17T08:35:26Z",
-   "2026-12-17T08:55:20Z",
-   "2026-12-17T09:15:34Z",
-   "2026-12-17T09:35:19Z",
-   "2026-12-17T09:38:54Z",
-   "2026-12-17T09:55:19Z",
-   "2026-12-17T10:15:22Z",
-   "2026-12-17T10:35:18Z",
-   "2026-12-17T10:55:18Z",
-   "2026-12-17T11:15:21Z",
-   "2026-12-17T11:35:28Z",
-   "2026-12-17T11:55:22Z",
-   "2026-12-17T12:15:25Z",
-   "2026-12-17T12:35:24Z",
-   "2026-12-17T12:55:30Z",
-   "2026-12-17T13:15:31Z",
-   "2026-12-17T13:31:08Z",
-   "2026-12-17T13:35:18Z",
-   "2026-12-17T13:55:22Z",
-   "2026-12-17T14:15:24Z",
-   "2026-12-17T14:35:17Z",
-   "2026-12-17T14:55:19Z",
-   "2026-12-17T15:15:28Z",
-   "2026-12-17T15:21:49Z",
-   "2026-12-17T15:27:53Z",
-   "2026-12-17T15:35:19Z",
-   "2026-12-17T15:55:20Z",
-   "2026-12-17T16:15:22Z",
-   "2026-12-17T16:28:56Z",
-   "2026-12-17T16:35:18Z",
-   "2026-12-17T16:55:21Z",
-   "2026-12-17T17:15:24Z",
-   "2026-12-17T17:35:18Z",
-   "2026-12-17T17:55:24Z",
-   "2026-12-17T18:15:22Z",
-   "2026-12-17T18:35:18Z",
-   "2026-12-17T18:55:21Z",
-   "2026-12-17T19:08:38Z",
-   "2026-12-17T19:15:37Z",
-   "2026-12-17T19:35:22Z",
-   "2026-12-17T19:55:17Z",
-   "2026-12-17T19:57:02Z",
-   "2026-12-17T20:05:51Z",
-   "2026-12-17T20:15:46Z",
-   "2026-12-17T20:35:20Z",
-   "2026-12-17T20:55:32Z",
-   "2026-12-17T21:09:40Z",
-   "2026-12-17T21:15:28Z",
-   "2026-12-17T21:35:21Z",
-   "2026-12-17T21:55:18Z",
-   "2026-12-17T22:15:21Z",
-   "2026-12-17T22:35:29Z",
-   "2026-12-17T22:55:05Z",
-   "2026-12-17T22:55:55Z",
-   "2026-12-17T23:15:24Z",
-   "2026-12-17T23:35:26Z",
-   "2026-12-17T23:52:02Z",
    "2026-12-17T23:55:21Z",
    "2026-12-17T23:59:03Z",
    "2026-12-18T00:15:27Z",
@@ -187,7 +97,100 @@
    "2026-12-18T22:55:25Z",
    "2026-12-18T23:15:27Z",
    "2026-12-18T23:40:36Z",
-   "2026-12-18T23:55:38Z"
+   "2026-12-18T23:55:38Z",
+   "2026-12-19T00:15:32Z",
+   "2026-12-19T00:35:23Z",
+   "2026-12-19T00:43:51Z",
+   "2026-12-19T00:55:21Z",
+   "2026-12-19T01:15:30Z",
+   "2026-12-19T01:35:27Z",
+   "2026-12-19T01:40:01Z",
+   "2026-12-19T01:45:51Z",
+   "2026-12-19T01:55:28Z",
+   "2026-12-19T02:15:42Z",
+   "2026-12-19T02:35:26Z",
+   "2026-12-19T02:55:37Z",
+   "2026-12-19T03:15:42Z",
+   "2026-12-19T03:35:24Z",
+   "2026-12-19T03:55:26Z",
+   "2026-12-19T04:15:32Z",
+   "2026-12-19T04:35:37Z",
+   "2026-12-19T04:55:22Z",
+   "2026-12-19T04:58:29Z",
+   "2026-12-19T05:15:28Z",
+   "2026-12-19T05:35:19Z",
+   "2026-12-19T05:55:22Z",
+   "2026-12-19T06:15:26Z",
+   "2026-12-19T06:31:26Z",
+   "2026-12-19T06:35:24Z",
+   "2026-12-19T06:55:23Z",
+   "2026-12-19T06:58:39Z",
+   "2026-12-19T07:08:36Z",
+   "2026-12-19T07:15:29Z",
+   "2026-12-19T07:35:20Z",
+   "2026-12-19T07:55:25Z",
+   "2026-12-19T08:15:23Z",
+   "2026-12-19T08:35:22Z",
+   "2026-12-19T08:55:26Z",
+   "2026-12-19T09:15:24Z",
+   "2026-12-19T09:35:26Z",
+   "2026-12-19T09:55:20Z",
+   "2026-12-19T10:15:26Z",
+   "2026-12-19T10:35:24Z",
+   "2026-12-19T10:41:15Z",
+   "2026-12-19T10:55:27Z",
+   "2026-12-19T11:15:27Z",
+   "2026-12-19T11:35:26Z",
+   "2026-12-19T11:55:36Z",
+   "2026-12-19T12:15:31Z",
+   "2026-12-19T12:35:44Z",
+   "2026-12-19T12:55:21Z",
+   "2026-12-19T13:15:28Z",
+   "2026-12-19T13:25:02Z",
+   "2026-12-19T13:34:20Z",
+   "2026-12-19T13:35:33Z",
+   "2026-12-19T13:40:58Z",
+   "2026-12-19T13:55:25Z",
+   "2026-12-19T14:15:26Z",
+   "2026-12-19T14:35:24Z",
+   "2026-12-19T14:55:40Z",
+   "2026-12-19T15:15:44Z",
+   "2026-12-19T15:35:22Z",
+   "2026-12-19T15:51:04Z",
+   "2026-12-19T15:55:22Z",
+   "2026-12-19T16:15:23Z",
+   "2026-12-19T16:35:22Z",
+   "2026-12-19T16:55:36Z",
+   "2026-12-19T17:15:25Z",
+   "2026-12-19T17:35:23Z",
+   "2026-12-19T17:53:41Z",
+   "2026-12-19T17:55:22Z",
+   "2026-12-19T17:57:56Z",
+   "2026-12-19T18:15:23Z",
+   "2026-12-19T18:35:23Z",
+   "2026-12-19T18:37:13Z",
+   "2026-12-19T18:55:23Z",
+   "2026-12-19T19:15:28Z",
+   "2026-12-19T19:35:23Z",
+   "2026-12-19T19:46:38Z",
+   "2026-12-19T19:55:20Z",
+   "2026-12-19T20:15:29Z",
+   "2026-12-19T20:35:20Z",
+   "2026-12-19T20:55:40Z",
+   "2026-12-19T20:56:07Z",
+   "2026-12-19T21:15:27Z",
+   "2026-12-19T21:35:45Z",
+   "2026-12-19T21:40:11Z",
+   "2026-12-19T21:55:26Z",
+   "2026-12-19T22:15:36Z",
+   "2026-12-19T22:21:29Z",
+   "2026-12-19T22:35:21Z",
+   "2026-12-19T22:55:25Z",
+   "2026-12-19T22:58:20Z",
+   "2026-12-19T23:15:25Z",
+   "2026-12-19T23:35:23Z",
+   "2026-12-19T23:41:09Z",
+   "2026-12-19T23:55:19Z"
   ],
   "interval_minutes": 20,
   "stale_after_minutes": 180,
@@ -195,8 +198,8 @@
   "status": "ACTIVE",
   "workflow_url": "https://github.com/BioComputingUP/BioComp_resource_monitor/actions/workflows/monitor-check.yml"
  },
- "runs_total": 3913,
- "last_run": "2026-12-18T23:55:38Z",
+ "runs_total": 4006,
+ "last_run": "2026-12-19T23:55:19Z",
  "resource_count": 32,
  "api_count": 9,
  "target": 0.99,
@@ -231,7 +234,7 @@
    "code": 200,
    "error": null,
    "first_seen": "2026-10-27T09:19:14Z",
-   "last_checked": "2026-12-18T23:55:39Z",
+   "last_checked": "2026-12-19T23:55:20Z",
    "final_url": "https://disprot.org/",
    "url_review": false,
    "tls_warning": null,
@@ -239,35 +242,35 @@
     "today": {
      "uptime": 1.0,
      "coverage": 1.0,
-     "checks": 88,
+     "checks": 93,
      "down": 0,
      "challenged": 0
     },
     "7d": {
-     "uptime": 0.9982486865148862,
+     "uptime": 1.0,
      "coverage": 1.0,
-     "checks": 571,
-     "down": 1,
+     "checks": 587,
+     "down": 0,
      "challenged": 0
     },
     "30d": {
-     "uptime": 0.9926500612494896,
+     "uptime": 0.9930838079739626,
      "coverage": 1.0,
-     "checks": 2449,
-     "down": 18,
+     "checks": 2458,
+     "down": 17,
      "challenged": 0
     },
     "90d": {
-     "uptime": 0.9948888320981344,
+     "uptime": 0.9950074887668497,
      "coverage": 1.0,
-     "checks": 3913,
+     "checks": 4006,
      "down": 20,
      "challenged": 0
     },
     "365d": {
-     "uptime": 0.9948888320981344,
+     "uptime": 0.9950074887668497,
      "coverage": 1.0,
-     "checks": 3913,
+     "checks": 4006,
      "down": 20,
      "challenged": 0
     }
@@ -275,7 +278,7 @@
    "latency_30d": {
     "p50": "≤1000 ms",
     "p95": "≤2000 ms",
-    "mean_ms": 923
+    "mean_ms": 920
    }
   },
   {
@@ -292,7 +295,7 @@
    "code": 200,
    "error": null,
    "first_seen": "2026-10-27T09:19:14Z",
-   "last_checked": "2026-12-18T23:55:39Z",
+   "last_checked": "2026-12-19T23:55:20Z",
    "final_url": "https://disprot.org/api/DP00003",
    "url_review": false,
    "tls_warning": null,
@@ -300,35 +303,35 @@
     "today": {
      "uptime": 1.0,
      "coverage": 1.0,
-     "checks": 88,
+     "checks": 93,
      "down": 0,
      "challenged": 0
     },
     "7d": {
-     "uptime": 0.9982486865148862,
+     "uptime": 0.9982964224872232,
      "coverage": 1.0,
-     "checks": 571,
+     "checks": 587,
      "down": 1,
      "challenged": 0
     },
     "30d": {
-     "uptime": 0.9914250714577378,
+     "uptime": 0.9918633034987795,
      "coverage": 1.0,
-     "checks": 2449,
-     "down": 21,
+     "checks": 2458,
+     "down": 20,
      "challenged": 0
     },
     "90d": {
-     "uptime": 0.9941221569128545,
+     "uptime": 0.9942586120818772,
      "coverage": 1.0,
-     "checks": 3913,
+     "checks": 4006,
      "down": 23,
      "challenged": 0
     },
     "365d": {
-     "uptime": 0.9941221569128545,
+     "uptime": 0.9942586120818772,
      "coverage": 1.0,
-     "checks": 3913,
+     "checks": 4006,
      "down": 23,
      "challenged": 0
     }
@@ -336,7 +339,7 @@
    "latency_30d": {
     "p50": "≤1000 ms",
     "p95": "≤2000 ms",
-    "mean_ms": 947
+    "mean_ms": 943
    }
   },
   {
@@ -353,7 +356,7 @@
    "code": 200,
    "error": null,
    "first_seen": "2026-10-27T09:19:14Z",
-   "last_checked": "2026-12-18T23:55:39Z",
+   "last_checked": "2026-12-19T23:55:20Z",
    "final_url": "https://mobidb.org/",
    "url_review": false,
    "tls_warning": null,
@@ -361,35 +364,35 @@
     "today": {
      "uptime": 1.0,
      "coverage": 1.0,
-     "checks": 88,
+     "checks": 93,
      "down": 0,
      "challenged": 0
     },
     "7d": {
      "uptime": 1.0,
      "coverage": 1.0,
-     "checks": 571,
+     "checks": 587,
      "down": 0,
      "challenged": 0
     },
     "30d": {
-     "uptime": 0.9934667211106574,
+     "uptime": 0.9934906427990235,
      "coverage": 1.0,
-     "checks": 2449,
+     "checks": 2458,
      "down": 16,
      "challenged": 0
     },
     "90d": {
-     "uptime": 0.995399948888321,
+     "uptime": 0.9955067398901648,
      "coverage": 1.0,
-     "checks": 3913,
+     "checks": 4006,
      "down": 18,
      "challenged": 0
     },
     "365d": {
-     "uptime": 0.995399948888321,
+     "uptime": 0.9955067398901648,
      "coverage": 1.0,
-     "checks": 3913,
+     "checks": 4006,
      "down": 18,
      "challenged": 0
     }
@@ -397,7 +400,7 @@
    "latency_30d": {
     "p50": "≤1000 ms",
     "p95": "≤2000 ms",
-    "mean_ms": 933
+    "mean_ms": 926
    }
   },
   {
@@ -414,7 +417,7 @@
    "code": 200,
    "error": null,
    "first_seen": "2026-10-27T09:19:14Z",
-   "last_checked": "2026-12-18T23:55:39Z",
+   "last_checked": "2026-12-19T23:55:20Z",
    "final_url": "https://mobidb.org/api/download?acc=P04637&format=json",
    "url_review": false,
    "tls_warning": null,
@@ -422,35 +425,35 @@
     "today": {
      "uptime": 1.0,
      "coverage": 1.0,
-     "checks": 88,
+     "checks": 93,
      "down": 0,
      "challenged": 0
     },
     "7d": {
-     "uptime": 0.9982486865148862,
+     "uptime": 1.0,
      "coverage": 1.0,
-     "checks": 571,
-     "down": 1,
+     "checks": 587,
+     "down": 0,
      "challenged": 0
     },
     "30d": {
-     "uptime": 0.9930583911800736,
+     "uptime": 0.9934906427990235,
      "coverage": 1.0,
-     "checks": 2449,
-     "down": 17,
+     "checks": 2458,
+     "down": 16,
      "challenged": 0
     },
     "90d": {
-     "uptime": 0.9951443904932277,
+     "uptime": 0.9952571143285073,
      "coverage": 1.0,
-     "checks": 3913,
+     "checks": 4006,
      "down": 19,
      "challenged": 0
     },
     "365d": {
-     "uptime": 0.9951443904932277,
+     "uptime": 0.9952571143285073,
      "coverage": 1.0,
-     "checks": 3913,
+     "checks": 4006,
      "down": 19,
      "challenged": 0
     }
@@ -458,7 +461,7 @@
    "latency_30d": {
     "p50": "≤1000 ms",
     "p95": "≤2000 ms",
-    "mean_ms": 1098
+    "mean_ms": 1095
    }
   },
   {
@@ -475,7 +478,7 @@
    "code": 200,
    "error": null,
    "first_seen": "2026-10-27T09:19:14Z",
-   "last_checked": "2026-12-18T23:55:39Z",
+   "last_checked": "2026-12-19T23:55:20Z",
    "final_url": "https://repeatsdb.org/",
    "url_review": false,
    "tls_warning": null,
@@ -483,35 +486,35 @@
     "today": {
      "uptime": 1.0,
      "coverage": 1.0,
-     "checks": 88,
+     "checks": 93,
      "down": 0,
      "challenged": 0
     },
     "7d": {
-     "uptime": 0.9982486865148862,
+     "uptime": 0.9982964224872232,
      "coverage": 1.0,
-     "checks": 571,
+     "checks": 587,
      "down": 1,
      "challenged": 0
     },
     "30d": {
-     "uptime": 0.9926500612494896,
+     "uptime": 0.9930838079739626,
      "coverage": 1.0,
-     "checks": 2449,
-     "down": 18,
+     "checks": 2458,
+     "down": 17,
      "challenged": 0
     },
     "90d": {
-     "uptime": 0.9887554306158958,
+     "uptime": 0.9890164752870694,
      "coverage": 1.0,
-     "checks": 3913,
+     "checks": 4006,
      "down": 44,
      "challenged": 0
     },
     "365d": {
-     "uptime": 0.9887554306158958,
+     "uptime": 0.9890164752870694,
      "coverage": 1.0,
-     "checks": 3913,
+     "checks": 4006,
      "down": 44,
      "challenged": 0
     }
@@ -519,7 +522,7 @@
    "latency_30d": {
     "p50": "≤1000 ms",
     "p95": "≤2000 ms",
-    "mean_ms": 924
+    "mean_ms": 919
    }
   },
   {
@@ -536,7 +539,7 @@
    "code": 200,
    "error": null,
    "first_seen": "2026-10-27T09:19:14Z",
-   "last_checked": "2026-12-18T23:55:40Z",
+   "last_checked": "2026-12-19T23:55:21Z",
    "final_url": "https://repeatsdb.org/api/production/annotations?skip=0&limit=1",
    "url_review": false,
    "tls_warning": null,
@@ -544,35 +547,35 @@
     "today": {
      "uptime": 1.0,
      "coverage": 1.0,
-     "checks": 88,
+     "checks": 93,
      "down": 0,
      "challenged": 0
     },
     "7d": {
-     "uptime": 0.9982486865148862,
+     "uptime": 1.0,
      "coverage": 1.0,
-     "checks": 571,
-     "down": 1,
+     "checks": 587,
+     "down": 0,
      "challenged": 0
     },
     "30d": {
-     "uptime": 0.9926500612494896,
+     "uptime": 0.9930838079739626,
      "coverage": 1.0,
-     "checks": 2449,
-     "down": 18,
+     "checks": 2458,
+     "down": 17,
      "challenged": 0
     },
     "90d": {
-     "uptime": 0.9887554306158958,
+     "uptime": 0.9890164752870694,
      "coverage": 1.0,
-     "checks": 3913,
+     "checks": 4006,
      "down": 44,
      "challenged": 0
     },
     "365d": {
-     "uptime": 0.9887554306158958,
+     "uptime": 0.9890164752870694,
      "coverage": 1.0,
-     "checks": 3913,
+     "checks": 4006,
      "down": 44,
      "challenged": 0
     }
@@ -580,7 +583,7 @@
    "latency_30d": {
     "p50": "≤2000 ms",
     "p95": "≤5000 ms",
-    "mean_ms": 1611
+    "mean_ms": 1608
    }
   },
   {
@@ -597,7 +600,7 @@
    "code": 200,
    "error": null,
    "first_seen": "2026-10-27T09:19:14Z",
-   "last_checked": "2026-12-18T23:55:39Z",
+   "last_checked": "2026-12-19T23:55:20Z",
    "final_url": "https://proteinensemble.org/",
    "url_review": false,
    "tls_warning": null,
@@ -605,35 +608,35 @@
     "today": {
      "uptime": 1.0,
      "coverage": 1.0,
-     "checks": 88,
+     "checks": 93,
      "down": 0,
      "challenged": 0
     },
     "7d": {
-     "uptime": 0.9982486865148862,
+     "uptime": 0.9982964224872232,
      "coverage": 1.0,
-     "checks": 571,
+     "checks": 587,
      "down": 1,
      "challenged": 0
     },
     "30d": {
-     "uptime": 0.9922417313189057,
+     "uptime": 0.9926769731489016,
      "coverage": 1.0,
-     "checks": 2449,
-     "down": 19,
+     "checks": 2458,
+     "down": 18,
      "challenged": 0
     },
     "90d": {
-     "uptime": 0.9946332737030411,
+     "uptime": 0.9947578632051922,
      "coverage": 1.0,
-     "checks": 3913,
+     "checks": 4006,
      "down": 21,
      "challenged": 0
     },
     "365d": {
-     "uptime": 0.9946332737030411,
+     "uptime": 0.9947578632051922,
      "coverage": 1.0,
-     "checks": 3913,
+     "checks": 4006,
      "down": 21,
      "challenged": 0
     }
@@ -641,7 +644,7 @@
    "latency_30d": {
     "p50": "≤1000 ms",
     "p95": "≤2000 ms",
-    "mean_ms": 916
+    "mean_ms": 912
    }
   },
   {
@@ -658,7 +661,7 @@
    "code": 200,
    "error": null,
    "first_seen": "2026-10-27T09:19:14Z",
-   "last_checked": "2026-12-18T23:55:40Z",
+   "last_checked": "2026-12-19T23:55:21Z",
    "final_url": "https://deposition.proteinensemble.org/v1/entries/PED00001",
    "url_review": false,
    "tls_warning": null,
@@ -666,35 +669,35 @@
     "today": {
      "uptime": 1.0,
      "coverage": 1.0,
-     "checks": 88,
+     "checks": 93,
      "down": 0,
      "challenged": 0
     },
     "7d": {
-     "uptime": 0.9964973730297724,
+     "uptime": 0.9982964224872232,
      "coverage": 1.0,
-     "checks": 571,
-     "down": 2,
+     "checks": 587,
+     "down": 1,
      "challenged": 0
     },
     "30d": {
-     "uptime": 0.9869334422213148,
+     "uptime": 0.9873881204231082,
      "coverage": 1.0,
-     "checks": 2449,
-     "down": 32,
+     "checks": 2458,
+     "down": 31,
      "challenged": 0
     },
     "90d": {
-     "uptime": 0.9905443393815487,
+     "uptime": 0.990763854218672,
      "coverage": 1.0,
-     "checks": 3913,
+     "checks": 4006,
      "down": 37,
      "challenged": 0
     },
     "365d": {
-     "uptime": 0.9905443393815487,
+     "uptime": 0.990763854218672,
      "coverage": 1.0,
-     "checks": 3913,
+     "checks": 4006,
      "down": 37,
      "challenged": 0
     }
@@ -702,7 +705,7 @@
    "latency_30d": {
     "p50": "≤2000 ms",
     "p95": "≤5000 ms",
-    "mean_ms": 2137
+    "mean_ms": 2136
    }
   },
   {
@@ -719,7 +722,7 @@
    "code": 200,
    "error": null,
    "first_seen": "2026-10-27T09:19:14Z",
-   "last_checked": "2026-12-18T23:55:39Z",
+   "last_checked": "2026-12-19T23:55:20Z",
    "final_url": "https://fuzdb.org/",
    "url_review": false,
    "tls_warning": null,
@@ -727,35 +730,35 @@
     "today": {
      "uptime": 1.0,
      "coverage": 1.0,
-     "checks": 88,
+     "checks": 93,
      "down": 0,
      "challenged": 0
     },
     "7d": {
-     "uptime": 0.9982486865148862,
+     "uptime": 0.9982964224872232,
      "coverage": 1.0,
-     "checks": 571,
+     "checks": 587,
      "down": 1,
      "challenged": 0
     },
     "30d": {
-     "uptime": 0.9934667211106574,
+     "uptime": 0.9934906427990235,
      "coverage": 1.0,
-     "checks": 2449,
+     "checks": 2458,
      "down": 16,
      "challenged": 0
     },
     "90d": {
-     "uptime": 0.995399948888321,
+     "uptime": 0.9955067398901648,
      "coverage": 1.0,
-     "checks": 3913,
+     "checks": 4006,
      "down": 18,
      "challenged": 0
     },
     "365d": {
-     "uptime": 0.995399948888321,
+     "uptime": 0.9955067398901648,
      "coverage": 1.0,
-     "checks": 3913,
+     "checks": 4006,
      "down": 18,
      "challenged": 0
     }
@@ -763,7 +766,7 @@
    "latency_30d": {
     "p50": "≤1000 ms",
     "p95": "≤2000 ms",
-    "mean_ms": 934
+    "mean_ms": 927
    }
   },
   {
@@ -780,7 +783,7 @@
    "code": 200,
    "error": null,
    "first_seen": "2026-10-27T09:19:14Z",
-   "last_checked": "2026-12-18T23:55:39Z",
+   "last_checked": "2026-12-19T23:55:20Z",
    "final_url": "https://fuzdb.org/api/entries?entry_id=FC00001",
    "url_review": false,
    "tls_warning": null,
@@ -788,35 +791,35 @@
     "today": {
      "uptime": 1.0,
      "coverage": 1.0,
-     "checks": 88,
+     "checks": 93,
      "down": 0,
      "challenged": 0
     },
     "7d": {
-     "uptime": 0.9982486865148862,
+     "uptime": 1.0,
      "coverage": 1.0,
-     "checks": 571,
-     "down": 1,
+     "checks": 587,
+     "down": 0,
      "challenged": 0
     },
     "30d": {
-     "uptime": 0.9934667211106574,
+     "uptime": 0.9934906427990235,
      "coverage": 1.0,
-     "checks": 2449,
+     "checks": 2458,
      "down": 16,
      "challenged": 0
     },
     "90d": {
-     "uptime": 0.995399948888321,
+     "uptime": 0.9955067398901648,
      "coverage": 1.0,
-     "checks": 3913,
+     "checks": 4006,
      "down": 18,
      "challenged": 0
     },
     "365d": {
-     "uptime": 0.995399948888321,
+     "uptime": 0.9955067398901648,
      "coverage": 1.0,
-     "checks": 3913,
+     "checks": 4006,
      "down": 18,
      "challenged": 0
     }
@@ -824,7 +827,7 @@
    "latency_30d": {
     "p50": "≤1000 ms",
     "p95": "≤2000 ms",
-    "mean_ms": 941
+    "mean_ms": 935
    }
   },
   {
@@ -841,7 +844,7 @@
    "code": 200,
    "error": null,
    "first_seen": "2026-10-27T09:19:14Z",
-   "last_checked": "2026-12-18T23:55:39Z",
+   "last_checked": "2026-12-19T23:55:20Z",
    "final_url": "https://apicuron.org/",
    "url_review": false,
    "tls_warning": null,
@@ -849,35 +852,35 @@
     "today": {
      "uptime": 1.0,
      "coverage": 1.0,
-     "checks": 88,
+     "checks": 93,
      "down": 0,
      "challenged": 0
     },
     "7d": {
-     "uptime": 0.9947460595446584,
+     "uptime": 0.9965928449744463,
      "coverage": 1.0,
-     "checks": 571,
-     "down": 3,
+     "checks": 587,
+     "down": 2,
      "challenged": 0
     },
     "30d": {
-     "uptime": 0.9918334013883218,
+     "uptime": 0.9922701383238405,
      "coverage": 1.0,
-     "checks": 2449,
-     "down": 20,
+     "checks": 2458,
+     "down": 19,
      "challenged": 0
     },
     "90d": {
-     "uptime": 0.9943777153079478,
+     "uptime": 0.9945082376435347,
      "coverage": 1.0,
-     "checks": 3913,
+     "checks": 4006,
      "down": 22,
      "challenged": 0
     },
     "365d": {
-     "uptime": 0.9943777153079478,
+     "uptime": 0.9945082376435347,
      "coverage": 1.0,
-     "checks": 3913,
+     "checks": 4006,
      "down": 22,
      "challenged": 0
     }
@@ -885,7 +888,7 @@
    "latency_30d": {
     "p50": "≤1000 ms",
     "p95": "≤2000 ms",
-    "mean_ms": 926
+    "mean_ms": 923
    }
   },
   {
@@ -902,7 +905,7 @@
    "code": 200,
    "error": null,
    "first_seen": "2026-10-27T09:19:14Z",
-   "last_checked": "2026-12-18T23:55:39Z",
+   "last_checked": "2026-12-19T23:55:20Z",
    "final_url": "https://apicuron.org/api/home",
    "url_review": false,
    "tls_warning": null,
@@ -910,35 +913,35 @@
     "today": {
      "uptime": 1.0,
      "coverage": 1.0,
-     "checks": 88,
+     "checks": 93,
      "down": 0,
      "challenged": 0
     },
     "7d": {
      "uptime": 1.0,
      "coverage": 1.0,
-     "checks": 571,
+     "checks": 587,
      "down": 0,
      "challenged": 0
     },
     "30d": {
-     "uptime": 0.9926500612494896,
+     "uptime": 0.9930838079739626,
      "coverage": 1.0,
-     "checks": 2449,
-     "down": 18,
+     "checks": 2458,
+     "down": 17,
      "challenged": 0
     },
     "90d": {
-     "uptime": 0.9948888320981344,
+     "uptime": 0.9950074887668497,
      "coverage": 1.0,
-     "checks": 3913,
+     "checks": 4006,
      "down": 20,
      "challenged": 0
     },
     "365d": {
-     "uptime": 0.9948888320981344,
+     "uptime": 0.9950074887668497,
      "coverage": 1.0,
-     "checks": 3913,
+     "checks": 4006,
      "down": 20,
      "challenged": 0
     }
@@ -946,7 +949,7 @@
    "latency_30d": {
     "p50": "≤1000 ms",
     "p95": "≤2000 ms",
-    "mean_ms": 948
+    "mean_ms": 945
    }
   },
   {
@@ -963,7 +966,7 @@
    "code": 200,
    "error": null,
    "first_seen": "2026-10-27T09:19:14Z",
-   "last_checked": "2026-12-18T23:55:39Z",
+   "last_checked": "2026-12-19T23:55:20Z",
    "final_url": "https://caid.idpcentral.org/",
    "url_review": false,
    "tls_warning": null,
@@ -971,35 +974,35 @@
     "today": {
      "uptime": 1.0,
      "coverage": 1.0,
-     "checks": 88,
+     "checks": 93,
      "down": 0,
      "challenged": 0
     },
     "7d": {
-     "uptime": 0.9947460595446584,
+     "uptime": 0.9965928449744463,
      "coverage": 1.0,
-     "checks": 571,
-     "down": 3,
+     "checks": 587,
+     "down": 2,
      "challenged": 0
     },
     "30d": {
-     "uptime": 0.9926500612494896,
+     "uptime": 0.9930838079739626,
      "coverage": 1.0,
-     "checks": 2449,
-     "down": 18,
+     "checks": 2458,
+     "down": 17,
      "challenged": 0
     },
     "90d": {
-     "uptime": 0.9948888320981344,
+     "uptime": 0.9950074887668497,
      "coverage": 1.0,
-     "checks": 3913,
+     "checks": 4006,
      "down": 20,
      "challenged": 0
     },
     "365d": {
-     "uptime": 0.9948888320981344,
+     "uptime": 0.9950074887668497,
      "coverage": 1.0,
-     "checks": 3913,
+     "checks": 4006,
      "down": 20,
      "challenged": 0
     }
@@ -1007,7 +1010,7 @@
    "latency_30d": {
     "p50": "≤1000 ms",
     "p95": "≤2000 ms",
-    "mean_ms": 933
+    "mean_ms": 931
    }
   },
   {
@@ -1024,7 +1027,7 @@
    "code": 200,
    "error": null,
    "first_seen": "2026-10-27T09:19:14Z",
-   "last_checked": "2026-12-18T23:55:39Z",
+   "last_checked": "2026-12-19T23:55:20Z",
    "final_url": "https://caid.idpcentral.org/dataset-repository/api/dataset/",
    "url_review": false,
    "tls_warning": null,
@@ -1032,35 +1035,35 @@
     "today": {
      "uptime": 1.0,
      "coverage": 1.0,
-     "checks": 88,
+     "checks": 93,
      "down": 0,
      "challenged": 0
     },
     "7d": {
-     "uptime": 0.9964973730297724,
+     "uptime": 0.9982964224872232,
      "coverage": 1.0,
-     "checks": 571,
-     "down": 2,
+     "checks": 587,
+     "down": 1,
      "challenged": 0
     },
     "30d": {
-     "uptime": 0.9922417313189057,
+     "uptime": 0.9926769731489016,
      "coverage": 1.0,
-     "checks": 2449,
-     "down": 19,
+     "checks": 2458,
+     "down": 18,
      "challenged": 0
     },
     "90d": {
-     "uptime": 0.9946332737030411,
+     "uptime": 0.9947578632051922,
      "coverage": 1.0,
-     "checks": 3913,
+     "checks": 4006,
      "down": 21,
      "challenged": 0
     },
     "365d": {
-     "uptime": 0.9946332737030411,
+     "uptime": 0.9947578632051922,
      "coverage": 1.0,
-     "checks": 3913,
+     "checks": 4006,
      "down": 21,
      "challenged": 0
     }
@@ -1068,7 +1071,7 @@
    "latency_30d": {
     "p50": "≤1000 ms",
     "p95": "≤2000 ms",
-    "mean_ms": 1016
+    "mean_ms": 1013
    }
   },
   {
@@ -1085,7 +1088,7 @@
    "code": 200,
    "error": null,
    "first_seen": "2026-10-27T09:19:14Z",
-   "last_checked": "2026-12-18T23:55:42Z",
+   "last_checked": "2026-12-19T23:55:22Z",
    "final_url": "https://idpcentral.org/",
    "url_review": false,
    "tls_warning": null,
@@ -1093,35 +1096,35 @@
     "today": {
      "uptime": 1.0,
      "coverage": 1.0,
-     "checks": 88,
+     "checks": 93,
      "down": 0,
      "challenged": 0
     },
     "7d": {
-     "uptime": 0.9982486865148862,
+     "uptime": 1.0,
      "coverage": 1.0,
-     "checks": 571,
-     "down": 1,
+     "checks": 587,
+     "down": 0,
      "challenged": 0
     },
     "30d": {
-     "uptime": 0.9926500612494896,
+     "uptime": 0.9926769731489016,
      "coverage": 1.0,
-     "checks": 2449,
+     "checks": 2458,
      "down": 18,
      "challenged": 0
     },
     "90d": {
-     "uptime": 0.9943777153079478,
+     "uptime": 0.9945082376435347,
      "coverage": 1.0,
-     "checks": 3913,
+     "checks": 4006,
      "down": 22,
      "challenged": 0
     },
     "365d": {
-     "uptime": 0.9943777153079478,
+     "uptime": 0.9945082376435347,
      "coverage": 1.0,
-     "checks": 3913,
+     "checks": 4006,
      "down": 22,
      "challenged": 0
     }
@@ -1129,7 +1132,7 @@
    "latency_30d": {
     "p50": "≤5000 ms",
     "p95": "≤5000 ms",
-    "mean_ms": 2444
+    "mean_ms": 2443
    }
   },
   {
@@ -1146,7 +1149,7 @@
    "code": 200,
    "error": null,
    "first_seen": "2026-10-27T09:19:14Z",
-   "last_checked": "2026-12-18T23:55:39Z",
+   "last_checked": "2026-12-19T23:55:20Z",
    "final_url": "http://phytotypedb.bio.unipd.it/",
    "url_review": false,
    "tls_warning": null,
@@ -1154,35 +1157,35 @@
     "today": {
      "uptime": 1.0,
      "coverage": 1.0,
-     "checks": 88,
+     "checks": 93,
      "down": 0,
      "challenged": 0
     },
     "7d": {
      "uptime": 1.0,
      "coverage": 1.0,
-     "checks": 571,
+     "checks": 587,
      "down": 0,
      "challenged": 0
     },
     "30d": {
-     "uptime": 0.9946917109024092,
+     "uptime": 0.9947111472742066,
      "coverage": 1.0,
-     "checks": 2449,
+     "checks": 2458,
      "down": 13,
      "challenged": 0
     },
     "90d": {
-     "uptime": 0.9966777408637874,
+     "uptime": 0.9967548676984523,
      "coverage": 1.0,
-     "checks": 3913,
+     "checks": 4006,
      "down": 13,
      "challenged": 0
     },
     "365d": {
-     "uptime": 0.9966777408637874,
+     "uptime": 0.9967548676984523,
      "coverage": 1.0,
-     "checks": 3913,
+     "checks": 4006,
      "down": 13,
      "challenged": 0
     }
@@ -1207,7 +1210,7 @@
    "code": 200,
    "error": null,
    "first_seen": "2026-10-27T09:19:14Z",
-   "last_checked": "2026-12-18T23:55:39Z",
+   "last_checked": "2026-12-19T23:55:20Z",
    "final_url": "https://vhldb.org/",
    "url_review": false,
    "tls_warning": null,
@@ -1215,35 +1218,35 @@
     "today": {
      "uptime": 1.0,
      "coverage": 1.0,
-     "checks": 88,
+     "checks": 93,
      "down": 0,
      "challenged": 0
     },
     "7d": {
-     "uptime": 0.9947460595446584,
+     "uptime": 0.9965928449744463,
      "coverage": 1.0,
-     "checks": 571,
-     "down": 3,
+     "checks": 587,
+     "down": 2,
      "challenged": 0
     },
     "30d": {
-     "uptime": 0.9922417313189057,
+     "uptime": 0.9926769731489016,
      "coverage": 1.0,
-     "checks": 2449,
-     "down": 19,
+     "checks": 2458,
+     "down": 18,
      "challenged": 0
     },
     "90d": {
-     "uptime": 0.9946332737030411,
+     "uptime": 0.9947578632051922,
      "coverage": 1.0,
-     "checks": 3913,
+     "checks": 4006,
      "down": 21,
      "challenged": 0
     },
     "365d": {
-     "uptime": 0.9946332737030411,
+     "uptime": 0.9947578632051922,
      "coverage": 1.0,
-     "checks": 3913,
+     "checks": 4006,
      "down": 21,
      "challenged": 0
     }
@@ -1251,7 +1254,7 @@
    "latency_30d": {
     "p50": "≤1000 ms",
     "p95": "≤2000 ms",
-    "mean_ms": 924
+    "mean_ms": 920
    }
   },
   {
@@ -1268,7 +1271,7 @@
    "code": 200,
    "error": null,
    "first_seen": "2026-10-27T09:19:14Z",
-   "last_checked": "2026-12-18T23:55:39Z",
+   "last_checked": "2026-12-19T23:55:20Z",
    "final_url": "https://ring.biocomputingup.it/",
    "url_review": false,
    "tls_warning": null,
@@ -1276,35 +1279,35 @@
     "today": {
      "uptime": 1.0,
      "coverage": 1.0,
-     "checks": 88,
+     "checks": 93,
      "down": 0,
      "challenged": 0
     },
     "7d": {
-     "uptime": 0.9982486865148862,
+     "uptime": 0.9982964224872232,
      "coverage": 1.0,
-     "checks": 571,
+     "checks": 587,
      "down": 1,
      "challenged": 0
     },
     "30d": {
-     "uptime": 0.9926500612494896,
+     "uptime": 0.9930838079739626,
      "coverage": 1.0,
-     "checks": 2449,
-     "down": 18,
+     "checks": 2458,
+     "down": 17,
      "challenged": 0
     },
     "90d": {
-     "uptime": 0.9948888320981344,
+     "uptime": 0.9950074887668497,
      "coverage": 1.0,
-     "checks": 3913,
+     "checks": 4006,
      "down": 20,
      "challenged": 0
     },
     "365d": {
-     "uptime": 0.9948888320981344,
+     "uptime": 0.9950074887668497,
      "coverage": 1.0,
-     "checks": 3913,
+     "checks": 4006,
      "down": 20,
      "challenged": 0
     }
@@ -1312,7 +1315,7 @@
    "latency_30d": {
     "p50": "≤1000 ms",
     "p95": "≤2000 ms",
-    "mean_ms": 999
+    "mean_ms": 997
    }
   },
   {
@@ -1329,7 +1332,7 @@
    "code": 200,
    "error": null,
    "first_seen": "2026-10-27T09:19:14Z",
-   "last_checked": "2026-12-18T23:55:39Z",
+   "last_checked": "2026-12-19T23:55:20Z",
    "final_url": "https://fuzdrop.bio.unipd.it/",
    "url_review": false,
    "tls_warning": null,
@@ -1337,35 +1340,35 @@
     "today": {
      "uptime": 1.0,
      "coverage": 1.0,
-     "checks": 88,
+     "checks": 93,
      "down": 0,
      "challenged": 0
     },
     "7d": {
-     "uptime": 0.9982486865148862,
+     "uptime": 0.9982964224872232,
      "coverage": 1.0,
-     "checks": 571,
+     "checks": 587,
      "down": 1,
      "challenged": 0
     },
     "30d": {
-     "uptime": 0.9926500612494896,
+     "uptime": 0.9930838079739626,
      "coverage": 1.0,
-     "checks": 2449,
-     "down": 18,
+     "checks": 2458,
+     "down": 17,
      "challenged": 0
     },
     "90d": {
-     "uptime": 0.9948888320981344,
+     "uptime": 0.9950074887668497,
      "coverage": 1.0,
-     "checks": 3913,
+     "checks": 4006,
      "down": 20,
      "challenged": 0
     },
     "365d": {
-     "uptime": 0.9948888320981344,
+     "uptime": 0.9950074887668497,
      "coverage": 1.0,
-     "checks": 3913,
+     "checks": 4006,
      "down": 20,
      "challenged": 0
     }
@@ -1373,7 +1376,7 @@
    "latency_30d": {
     "p50": "≤1000 ms",
     "p95": "≤2000 ms",
-    "mean_ms": 1073
+    "mean_ms": 1069
    }
   },
   {
@@ -1390,7 +1393,7 @@
    "code": 200,
    "error": null,
    "first_seen": "2026-10-27T09:19:14Z",
-   "last_checked": "2026-12-18T23:55:39Z",
+   "last_checked": "2026-12-19T23:55:20Z",
    "final_url": "https://fuzpred.bio.unipd.it/predictor",
    "url_review": false,
    "tls_warning": null,
@@ -1398,35 +1401,35 @@
     "today": {
      "uptime": 1.0,
      "coverage": 1.0,
-     "checks": 88,
+     "checks": 93,
      "down": 0,
      "challenged": 0
     },
     "7d": {
      "uptime": 1.0,
      "coverage": 1.0,
-     "checks": 571,
+     "checks": 587,
      "down": 0,
      "challenged": 0
     },
     "30d": {
-     "uptime": 0.9930583911800736,
+     "uptime": 0.9930838079739626,
      "coverage": 1.0,
-     "checks": 2449,
+     "checks": 2458,
      "down": 17,
      "challenged": 0
     },
     "90d": {
-     "uptime": 0.9951443904932277,
+     "uptime": 0.9952571143285073,
      "coverage": 1.0,
-     "checks": 3913,
+     "checks": 4006,
      "down": 19,
      "challenged": 0
     },
     "365d": {
-     "uptime": 0.9951443904932277,
+     "uptime": 0.9952571143285073,
      "coverage": 1.0,
-     "checks": 3913,
+     "checks": 4006,
      "down": 19,
      "challenged": 0
     }
@@ -1434,7 +1437,7 @@
    "latency_30d": {
     "p50": "≤1000 ms",
     "p95": "≤2000 ms",
-    "mean_ms": 1057
+    "mean_ms": 1049
    }
   },
   {
@@ -1451,7 +1454,7 @@
    "code": 200,
    "error": null,
    "first_seen": "2026-10-27T09:19:14Z",
-   "last_checked": "2026-12-18T23:55:39Z",
+   "last_checked": "2026-12-19T23:55:20Z",
    "final_url": "https://inga.bio.unipd.it/",
    "url_review": false,
    "tls_warning": null,
@@ -1459,35 +1462,35 @@
     "today": {
      "uptime": 1.0,
      "coverage": 1.0,
-     "checks": 88,
+     "checks": 93,
      "down": 0,
      "challenged": 0
     },
     "7d": {
-     "uptime": 0.9982486865148862,
+     "uptime": 0.9982964224872232,
      "coverage": 1.0,
-     "checks": 571,
+     "checks": 587,
      "down": 1,
      "challenged": 0
     },
     "30d": {
-     "uptime": 0.9922417313189057,
+     "uptime": 0.9926769731489016,
      "coverage": 1.0,
-     "checks": 2449,
-     "down": 19,
+     "checks": 2458,
+     "down": 18,
      "challenged": 0
     },
     "90d": {
-     "uptime": 0.9946332737030411,
+     "uptime": 0.9947578632051922,
      "coverage": 1.0,
-     "checks": 3913,
+     "checks": 4006,
      "down": 21,
      "challenged": 0
     },
     "365d": {
-     "uptime": 0.9946332737030411,
+     "uptime": 0.9947578632051922,
      "coverage": 1.0,
-     "checks": 3913,
+     "checks": 4006,
      "down": 21,
      "challenged": 0
     }
@@ -1495,7 +1498,7 @@
    "latency_30d": {
     "p50": "≤1000 ms",
     "p95": "≤2000 ms",
-    "mean_ms": 1070
+    "mean_ms": 1068
    }
   },
   {
@@ -1512,7 +1515,7 @@
    "code": 200,
    "error": null,
    "first_seen": "2026-10-27T10:59:29Z",
-   "last_checked": "2026-12-18T23:55:39Z",
+   "last_checked": "2026-12-19T23:55:20Z",
    "final_url": "https://bluues.biocomputingup.it/",
    "url_review": false,
    "tls_warning": null,
@@ -1520,35 +1523,35 @@
     "today": {
      "uptime": 1.0,
      "coverage": 1.0,
-     "checks": 88,
+     "checks": 93,
      "down": 0,
      "challenged": 0
     },
     "7d": {
-     "uptime": 0.9964973730297724,
+     "uptime": 0.9982964224872232,
      "coverage": 1.0,
-     "checks": 571,
-     "down": 2,
+     "checks": 587,
+     "down": 1,
      "challenged": 0
     },
     "30d": {
-     "uptime": 0.9926500612494896,
+     "uptime": 0.9926769731489016,
      "coverage": 1.0,
-     "checks": 2449,
+     "checks": 2458,
      "down": 18,
      "challenged": 0
     },
     "90d": {
-     "uptime": 0.9948862183584761,
+     "uptime": 0.995004995004995,
      "coverage": 1.0,
-     "checks": 3911,
+     "checks": 4004,
      "down": 20,
      "challenged": 0
     },
     "365d": {
-     "uptime": 0.9948862183584761,
+     "uptime": 0.995004995004995,
      "coverage": 1.0,
-     "checks": 3911,
+     "checks": 4004,
      "down": 20,
      "challenged": 0
     }
@@ -1556,7 +1559,7 @@
    "latency_30d": {
     "p50": "≤1000 ms",
     "p95": "≤2000 ms",
-    "mean_ms": 996
+    "mean_ms": 990
    }
   },
   {
@@ -1573,7 +1576,7 @@
    "code": 200,
    "error": null,
    "first_seen": "2026-10-27T10:59:29Z",
-   "last_checked": "2026-12-18T23:55:39Z",
+   "last_checked": "2026-12-19T23:55:20Z",
    "final_url": "https://pasta.biocomputingup.it/",
    "url_review": false,
    "tls_warning": null,
@@ -1581,35 +1584,35 @@
     "today": {
      "uptime": 1.0,
      "coverage": 1.0,
-     "checks": 88,
+     "checks": 93,
      "down": 0,
      "challenged": 0
     },
     "7d": {
-     "uptime": 0.9964973730297724,
+     "uptime": 0.9982964224872232,
      "coverage": 1.0,
-     "checks": 571,
-     "down": 2,
+     "checks": 587,
+     "down": 1,
      "challenged": 0
     },
     "30d": {
-     "uptime": 0.9926500612494896,
+     "uptime": 0.9930838079739626,
      "coverage": 1.0,
-     "checks": 2449,
-     "down": 18,
+     "checks": 2458,
+     "down": 17,
      "challenged": 0
     },
     "90d": {
-     "uptime": 0.9948862183584761,
+     "uptime": 0.995004995004995,
      "coverage": 1.0,
-     "checks": 3911,
+     "checks": 4004,
      "down": 20,
      "challenged": 0
     },
     "365d": {
-     "uptime": 0.9948862183584761,
+     "uptime": 0.995004995004995,
      "coverage": 1.0,
-     "checks": 3911,
+     "checks": 4004,
      "down": 20,
      "challenged": 0
     }
@@ -1617,7 +1620,7 @@
    "latency_30d": {
     "p50": "≤1000 ms",
     "p95": "≤2000 ms",
-    "mean_ms": 998
+    "mean_ms": 995
    }
   },
   {
@@ -1629,56 +1632,56 @@
    "parent": null,
    "group": "Lab website",
    "state": "up",
-   "since": "2026-12-18T20:41:39Z",
+   "since": "2026-12-19T23:15:25Z",
    "reason": "ok",
    "code": 200,
    "error": null,
    "first_seen": "2026-10-27T09:19:14Z",
-   "last_checked": "2026-12-18T23:55:40Z",
+   "last_checked": "2026-12-19T23:55:22Z",
    "final_url": "https://biocomputingup.it/",
    "url_review": false,
    "tls_warning": null,
    "windows": {
     "today": {
-     "uptime": 0.9204545454545454,
+     "uptime": 0.9139784946236559,
      "coverage": 1.0,
-     "checks": 88,
-     "down": 7,
+     "checks": 93,
+     "down": 8,
      "challenged": 0
     },
     "7d": {
-     "uptime": 0.9509632224168126,
+     "uptime": 0.938671209540034,
      "coverage": 1.0,
-     "checks": 571,
-     "down": 28,
+     "checks": 587,
+     "down": 36,
      "challenged": 0
     },
     "30d": {
-     "uptime": 0.9869334422213148,
+     "uptime": 0.983726606997559,
      "coverage": 1.0,
-     "checks": 2449,
-     "down": 32,
+     "checks": 2458,
+     "down": 40,
      "challenged": 0
     },
     "90d": {
-     "uptime": 0.9884998722208025,
+     "uptime": 0.9867698452321517,
      "coverage": 1.0,
-     "checks": 3913,
-     "down": 45,
+     "checks": 4006,
+     "down": 53,
      "challenged": 0
     },
     "365d": {
-     "uptime": 0.9884998722208025,
+     "uptime": 0.9867698452321517,
      "coverage": 1.0,
-     "checks": 3913,
-     "down": 45,
+     "checks": 4006,
+     "down": 53,
      "challenged": 0
     }
    },
    "latency_30d": {
     "p50": "≤2000 ms",
     "p95": "≤5000 ms",
-    "mean_ms": 2187
+    "mean_ms": 2150
    }
   },
   {
@@ -1695,7 +1698,7 @@
    "code": 200,
    "error": null,
    "first_seen": "2026-10-27T09:19:14Z",
-   "last_checked": "2026-12-18T23:55:39Z",
+   "last_checked": "2026-12-19T23:55:20Z",
    "final_url": "https://nto-registry.org/",
    "url_review": false,
    "tls_warning": null,
@@ -1703,35 +1706,35 @@
     "today": {
      "uptime": 1.0,
      "coverage": 1.0,
-     "checks": 88,
+     "checks": 93,
      "down": 0,
      "challenged": 0
     },
     "7d": {
      "uptime": 1.0,
      "coverage": 1.0,
-     "checks": 571,
+     "checks": 587,
      "down": 0,
      "challenged": 0
     },
     "30d": {
      "uptime": 1.0,
      "coverage": 1.0,
-     "checks": 2449,
+     "checks": 2458,
      "down": 0,
      "challenged": 0
     },
     "90d": {
      "uptime": 1.0,
      "coverage": 1.0,
-     "checks": 3913,
+     "checks": 4006,
      "down": 0,
      "challenged": 0
     },
     "365d": {
      "uptime": 1.0,
      "coverage": 1.0,
-     "checks": 3913,
+     "checks": 4006,
      "down": 0,
      "challenged": 0
     }
@@ -1739,7 +1742,7 @@
    "latency_30d": {
     "p50": "≤500 ms",
     "p95": "≤1000 ms",
-    "mean_ms": 364
+    "mean_ms": 363
    }
   },
   {
@@ -1756,7 +1759,7 @@
    "code": 200,
    "error": null,
    "first_seen": "2026-10-27T11:00:42Z",
-   "last_checked": "2026-12-18T23:55:40Z",
+   "last_checked": "2026-12-19T23:55:20Z",
    "final_url": "https://dome-ml.org/",
    "url_review": false,
    "tls_warning": null,
@@ -1764,35 +1767,35 @@
     "today": {
      "uptime": 1.0,
      "coverage": 1.0,
-     "checks": 88,
+     "checks": 93,
      "down": 0,
      "challenged": 0
     },
     "7d": {
-     "uptime": 0.9964973730297724,
+     "uptime": 0.9982964224872232,
      "coverage": 1.0,
-     "checks": 571,
-     "down": 2,
+     "checks": 587,
+     "down": 1,
      "challenged": 0
     },
     "30d": {
-     "uptime": 0.9922417313189057,
+     "uptime": 0.9926769731489016,
      "coverage": 1.0,
-     "checks": 2449,
-     "down": 19,
+     "checks": 2458,
+     "down": 18,
      "challenged": 0
     },
     "90d": {
-     "uptime": 0.9946291560102302,
+     "uptime": 0.9947539345490882,
      "coverage": 1.0,
-     "checks": 3910,
+     "checks": 4003,
      "down": 21,
      "challenged": 0
     },
     "365d": {
-     "uptime": 0.9946291560102302,
+     "uptime": 0.9947539345490882,
      "coverage": 1.0,
-     "checks": 3910,
+     "checks": 4003,
      "down": 21,
      "challenged": 0
     }
@@ -1800,7 +1803,7 @@
    "latency_30d": {
     "p50": "≤1000 ms",
     "p95": "≤2000 ms",
-    "mean_ms": 884
+    "mean_ms": 881
    }
   },
   {
@@ -1817,7 +1820,7 @@
    "code": 200,
    "error": null,
    "first_seen": "2026-10-27T11:00:42Z",
-   "last_checked": "2026-12-18T23:55:40Z",
+   "last_checked": "2026-12-19T23:55:20Z",
    "final_url": "https://registry.dome-ml.org/",
    "url_review": false,
    "tls_warning": null,
@@ -1825,35 +1828,35 @@
     "today": {
      "uptime": 1.0,
      "coverage": 1.0,
-     "checks": 88,
+     "checks": 93,
      "down": 0,
      "challenged": 0
     },
     "7d": {
-     "uptime": 0.9982486865148862,
+     "uptime": 1.0,
      "coverage": 1.0,
-     "checks": 571,
-     "down": 1,
+     "checks": 587,
+     "down": 0,
      "challenged": 0
     },
     "30d": {
-     "uptime": 0.9918334013883218,
+     "uptime": 0.9922701383238405,
      "coverage": 1.0,
-     "checks": 2449,
-     "down": 20,
+     "checks": 2458,
+     "down": 19,
      "challenged": 0
     },
     "90d": {
-     "uptime": 0.9946291560102302,
+     "uptime": 0.9947539345490882,
      "coverage": 1.0,
-     "checks": 3910,
+     "checks": 4003,
      "down": 21,
      "challenged": 0
     },
     "365d": {
-     "uptime": 0.9946291560102302,
+     "uptime": 0.9947539345490882,
      "coverage": 1.0,
-     "checks": 3910,
+     "checks": 4003,
      "down": 21,
      "challenged": 0
     }
@@ -1861,7 +1864,7 @@
    "latency_30d": {
     "p50": "≤1000 ms",
     "p95": "≤2000 ms",
-    "mean_ms": 876
+    "mean_ms": 874
    }
   },
   {
@@ -1878,7 +1881,7 @@
    "code": 200,
    "error": null,
    "first_seen": "2026-10-27T11:00:42Z",
-   "last_checked": "2026-12-18T23:55:40Z",
+   "last_checked": "2026-12-19T23:55:20Z",
    "final_url": "https://registry.dome-ml.org/api/review?skip=0&limit=1",
    "url_review": false,
    "tls_warning": null,
@@ -1886,35 +1889,35 @@
     "today": {
      "uptime": 1.0,
      "coverage": 1.0,
-     "checks": 88,
+     "checks": 93,
      "down": 0,
      "challenged": 0
     },
     "7d": {
-     "uptime": 0.9982486865148862,
+     "uptime": 1.0,
      "coverage": 1.0,
-     "checks": 571,
-     "down": 1,
+     "checks": 587,
+     "down": 0,
      "challenged": 0
     },
     "30d": {
-     "uptime": 0.9914250714577378,
+     "uptime": 0.9918633034987795,
      "coverage": 1.0,
-     "checks": 2449,
-     "down": 21,
+     "checks": 2458,
+     "down": 20,
      "challenged": 0
     },
     "90d": {
-     "uptime": 0.9943734015345268,
+     "uptime": 0.9945041219085686,
      "coverage": 1.0,
-     "checks": 3910,
+     "checks": 4003,
      "down": 22,
      "challenged": 0
     },
     "365d": {
-     "uptime": 0.9943734015345268,
+     "uptime": 0.9945041219085686,
      "coverage": 1.0,
-     "checks": 3910,
+     "checks": 4003,
      "down": 22,
      "challenged": 0
     }
@@ -1922,7 +1925,7 @@
    "latency_30d": {
     "p50": "≤1000 ms",
     "p95": "≤2000 ms",
-    "mean_ms": 920
+    "mean_ms": 918
    }
   },
   {
@@ -1939,7 +1942,7 @@
    "code": 200,
    "error": null,
    "first_seen": "2026-10-27T11:00:42Z",
-   "last_checked": "2026-12-18T23:55:40Z",
+   "last_checked": "2026-12-19T23:55:21Z",
    "final_url": "https://copilot.dome-ml.org/",
    "url_review": false,
    "tls_warning": null,
@@ -1947,35 +1950,35 @@
     "today": {
      "uptime": 1.0,
      "coverage": 1.0,
-     "checks": 88,
+     "checks": 93,
      "down": 0,
      "challenged": 0
     },
     "7d": {
-     "uptime": 0.9964973730297724,
+     "uptime": 0.9982964224872232,
      "coverage": 1.0,
-     "checks": 571,
-     "down": 2,
+     "checks": 587,
+     "down": 1,
      "challenged": 0
     },
     "30d": {
-     "uptime": 0.9926500612494896,
+     "uptime": 0.9926769731489016,
      "coverage": 1.0,
-     "checks": 2449,
+     "checks": 2458,
      "down": 18,
      "challenged": 0
     },
     "90d": {
-     "uptime": 0.9682864450127877,
+     "uptime": 0.9690232325755683,
      "coverage": 1.0,
-     "checks": 3910,
+     "checks": 4003,
      "down": 124,
      "challenged": 0
     },
     "365d": {
-     "uptime": 0.9682864450127877,
+     "uptime": 0.9690232325755683,
      "coverage": 1.0,
-     "checks": 3910,
+     "checks": 4003,
      "down": 124,
      "challenged": 0
     }
@@ -1983,7 +1986,7 @@
    "latency_30d": {
     "p50": "≤1000 ms",
     "p95": "≤2000 ms",
-    "mean_ms": 855
+    "mean_ms": 856
    }
   },
   {
@@ -2000,7 +2003,7 @@
    "code": 200,
    "error": null,
    "first_seen": "2026-10-27T11:00:42Z",
-   "last_checked": "2026-12-18T23:55:40Z",
+   "last_checked": "2026-12-19T23:55:21Z",
    "final_url": "https://osai.dome-ml.org/",
    "url_review": false,
    "tls_warning": null,
@@ -2008,35 +2011,35 @@
     "today": {
      "uptime": 1.0,
      "coverage": 1.0,
-     "checks": 88,
+     "checks": 93,
      "down": 0,
      "challenged": 0
     },
     "7d": {
      "uptime": 1.0,
      "coverage": 1.0,
-     "checks": 571,
+     "checks": 587,
      "down": 0,
      "challenged": 0
     },
     "30d": {
-     "uptime": 0.9934667211106574,
+     "uptime": 0.9938974776240846,
      "coverage": 1.0,
-     "checks": 2449,
-     "down": 16,
+     "checks": 2458,
+     "down": 15,
      "challenged": 0
     },
     "90d": {
-     "uptime": 0.9956521739130435,
+     "uptime": 0.9957531851111666,
      "coverage": 1.0,
-     "checks": 3910,
+     "checks": 4003,
      "down": 17,
      "challenged": 0
     },
     "365d": {
-     "uptime": 0.9956521739130435,
+     "uptime": 0.9957531851111666,
      "coverage": 1.0,
-     "checks": 3910,
+     "checks": 4003,
      "down": 17,
      "challenged": 0
     }
@@ -2044,7 +2047,7 @@
    "latency_30d": {
     "p50": "≤1000 ms",
     "p95": "≤2000 ms",
-    "mean_ms": 885
+    "mean_ms": 884
    }
   },
   {
@@ -2061,7 +2064,7 @@
    "code": 200,
    "error": null,
    "first_seen": "2026-10-27T11:00:42Z",
-   "last_checked": "2026-12-18T23:55:40Z",
+   "last_checked": "2026-12-19T23:55:20Z",
    "final_url": "https://observatory.dome-ml.org/",
    "url_review": false,
    "tls_warning": null,
@@ -2069,35 +2072,35 @@
     "today": {
      "uptime": 1.0,
      "coverage": 1.0,
-     "checks": 88,
+     "checks": 93,
      "down": 0,
      "challenged": 0
     },
     "7d": {
-     "uptime": 0.9982486865148862,
+     "uptime": 1.0,
      "coverage": 1.0,
-     "checks": 571,
-     "down": 1,
+     "checks": 587,
+     "down": 0,
      "challenged": 0
     },
     "30d": {
-     "uptime": 0.9930583911800736,
+     "uptime": 0.9934906427990235,
      "coverage": 1.0,
-     "checks": 2449,
-     "down": 17,
+     "checks": 2458,
+     "down": 16,
      "challenged": 0
     },
     "90d": {
-     "uptime": 0.9953964194373401,
+     "uptime": 0.995503372470647,
      "coverage": 1.0,
-     "checks": 3910,
+     "checks": 4003,
      "down": 18,
      "challenged": 0
     },
     "365d": {
-     "uptime": 0.9953964194373401,
+     "uptime": 0.995503372470647,
      "coverage": 1.0,
-     "checks": 3910,
+     "checks": 4003,
      "down": 18,
      "challenged": 0
     }
@@ -2105,7 +2108,7 @@
    "latency_30d": {
     "p50": "≤1000 ms",
     "p95": "≤2000 ms",
-    "mean_ms": 878
+    "mean_ms": 876
    }
   },
   {
@@ -2122,7 +2125,7 @@
    "code": 200,
    "error": null,
    "first_seen": "2026-10-27T09:19:14Z",
-   "last_checked": "2026-12-18T23:55:41Z",
+   "last_checked": "2026-12-19T23:55:21Z",
    "final_url": "http://old.protein.bio.unipd.it/align2/",
    "url_review": false,
    "tls_warning": null,
@@ -2130,35 +2133,35 @@
     "today": {
      "uptime": 1.0,
      "coverage": 1.0,
-     "checks": 88,
+     "checks": 93,
      "down": 0,
      "challenged": 0
     },
     "7d": {
      "uptime": 1.0,
      "coverage": 1.0,
-     "checks": 571,
+     "checks": 587,
      "down": 0,
      "challenged": 0
     },
     "30d": {
-     "uptime": 0.9991833401388321,
+     "uptime": 0.9991863303498779,
      "coverage": 1.0,
-     "checks": 2449,
+     "checks": 2458,
      "down": 2,
      "challenged": 0
     },
     "90d": {
-     "uptime": 0.9994888832098134,
+     "uptime": 0.9995007488766849,
      "coverage": 1.0,
-     "checks": 3913,
+     "checks": 4006,
      "down": 2,
      "challenged": 0
     },
     "365d": {
-     "uptime": 0.9994888832098134,
+     "uptime": 0.9995007488766849,
      "coverage": 1.0,
-     "checks": 3913,
+     "checks": 4006,
      "down": 2,
      "challenged": 0
     }
@@ -2166,7 +2169,7 @@
    "latency_30d": {
     "p50": "≤2000 ms",
     "p95": "≤5000 ms",
-    "mean_ms": 1455
+    "mean_ms": 1457
    }
   },
   {
@@ -2178,56 +2181,56 @@
    "parent": null,
    "group": "Legacy tools",
    "state": "up",
-   "since": "2026-12-18T20:41:39Z",
+   "since": "2026-12-19T23:15:25Z",
    "reason": "ok",
    "code": 200,
    "error": null,
    "first_seen": "2026-10-27T09:19:14Z",
-   "last_checked": "2026-12-18T23:55:42Z",
+   "last_checked": "2026-12-19T23:55:25Z",
    "final_url": "https://biocomputingup.it",
    "url_review": false,
    "tls_warning": null,
    "windows": {
     "today": {
-     "uptime": 0.9204545454545454,
+     "uptime": 0.9139784946236559,
      "coverage": 1.0,
-     "checks": 88,
-     "down": 7,
+     "checks": 93,
+     "down": 8,
      "challenged": 0
     },
     "7d": {
-     "uptime": 0.9509632224168126,
+     "uptime": 0.938671209540034,
      "coverage": 1.0,
-     "checks": 571,
-     "down": 28,
+     "checks": 587,
+     "down": 36,
      "challenged": 0
     },
     "30d": {
-     "uptime": 0.986116782360147,
+     "uptime": 0.9829129373474369,
      "coverage": 1.0,
-     "checks": 2449,
-     "down": 34,
+     "checks": 2458,
+     "down": 42,
      "challenged": 0
     },
     "90d": {
-     "uptime": 0.9913110145668286,
+     "uptime": 0.9895157264103844,
      "coverage": 1.0,
-     "checks": 3913,
-     "down": 34,
+     "checks": 4006,
+     "down": 42,
      "challenged": 0
     },
     "365d": {
-     "uptime": 0.9913110145668286,
+     "uptime": 0.9895157264103844,
      "coverage": 1.0,
-     "checks": 3913,
-     "down": 34,
+     "checks": 4006,
+     "down": 42,
      "challenged": 0
     }
    },
    "latency_30d": {
     "p50": "≤5000 ms",
     "p95": "≤10000 ms",
-    "mean_ms": 2903
+    "mean_ms": 2969
    }
   },
   {
@@ -2244,7 +2247,7 @@
    "code": 200,
    "error": null,
    "first_seen": "2026-10-27T09:19:14Z",
-   "last_checked": "2026-12-18T23:55:40Z",
+   "last_checked": "2026-12-19T23:55:21Z",
    "final_url": "http://old.protein.bio.unipd.it/fells/",
    "url_review": false,
    "tls_warning": null,
@@ -2252,35 +2255,35 @@
     "today": {
      "uptime": 1.0,
      "coverage": 1.0,
-     "checks": 88,
+     "checks": 93,
      "down": 0,
      "challenged": 0
     },
     "7d": {
      "uptime": 1.0,
      "coverage": 1.0,
-     "checks": 571,
+     "checks": 587,
      "down": 0,
      "challenged": 0
     },
     "30d": {
-     "uptime": 0.9995916700694161,
+     "uptime": 0.999593165174939,
      "coverage": 1.0,
-     "checks": 2449,
+     "checks": 2458,
      "down": 1,
      "challenged": 0
     },
     "90d": {
-     "uptime": 0.9997444416049067,
+     "uptime": 0.9997503744383425,
      "coverage": 1.0,
-     "checks": 3913,
+     "checks": 4006,
      "down": 1,
      "challenged": 0
     },
     "365d": {
-     "uptime": 0.9997444416049067,
+     "uptime": 0.9997503744383425,
      "coverage": 1.0,
-     "checks": 3913,
+     "checks": 4006,
      "down": 1,
      "challenged": 0
     }
@@ -2305,7 +2308,7 @@
    "code": 200,
    "error": null,
    "first_seen": "2026-11-20T15:55:36Z",
-   "last_checked": "2026-12-18T23:55:41Z",
+   "last_checked": "2026-12-19T23:55:21Z",
    "final_url": "http://old.protein.bio.unipd.it/fellsws/status/123456789012345678901234",
    "url_review": false,
    "tls_warning": null,
@@ -2313,35 +2316,35 @@
     "today": {
      "uptime": 1.0,
      "coverage": 1.0,
-     "checks": 88,
+     "checks": 93,
      "down": 0,
      "challenged": 0
     },
     "7d": {
      "uptime": 1.0,
      "coverage": 1.0,
-     "checks": 571,
+     "checks": 587,
      "down": 0,
      "challenged": 0
     },
     "30d": {
-     "uptime": 0.9995670995670995,
+     "uptime": 0.9995838535164377,
      "coverage": 1.0,
-     "checks": 2310,
+     "checks": 2403,
      "down": 1,
      "challenged": 0
     },
     "90d": {
-     "uptime": 0.9995670995670995,
+     "uptime": 0.9995838535164377,
      "coverage": 1.0,
-     "checks": 2310,
+     "checks": 2403,
      "down": 1,
      "challenged": 0
     },
     "365d": {
-     "uptime": 0.9995670995670995,
+     "uptime": 0.9995838535164377,
      "coverage": 1.0,
-     "checks": 2310,
+     "checks": 2403,
      "down": 1,
      "challenged": 0
     }
@@ -2349,7 +2352,7 @@
    "latency_30d": {
     "p50": "≤2000 ms",
     "p95": "≤2000 ms",
-    "mean_ms": 1432
+    "mean_ms": 1428
    }
   },
   {
@@ -2366,7 +2369,7 @@
    "code": 200,
    "error": null,
    "first_seen": "2026-10-27T09:19:14Z",
-   "last_checked": "2026-12-18T23:55:40Z",
+   "last_checked": "2026-12-19T23:55:21Z",
    "final_url": "http://old.protein.bio.unipd.it/neemo/",
    "url_review": false,
    "tls_warning": null,
@@ -2374,35 +2377,35 @@
     "today": {
      "uptime": 1.0,
      "coverage": 1.0,
-     "checks": 88,
+     "checks": 93,
      "down": 0,
      "challenged": 0
     },
     "7d": {
      "uptime": 1.0,
      "coverage": 1.0,
-     "checks": 571,
+     "checks": 587,
      "down": 0,
      "challenged": 0
     },
     "30d": {
-     "uptime": 0.9991833401388321,
+     "uptime": 0.9991863303498779,
      "coverage": 1.0,
-     "checks": 2449,
+     "checks": 2458,
      "down": 2,
      "challenged": 0
     },
     "90d": {
-     "uptime": 0.9994888832098134,
+     "uptime": 0.9995007488766849,
      "coverage": 1.0,
-     "checks": 3913,
+     "checks": 4006,
      "down": 2,
      "challenged": 0
     },
     "365d": {
-     "uptime": 0.9994888832098134,
+     "uptime": 0.9995007488766849,
      "coverage": 1.0,
-     "checks": 3913,
+     "checks": 4006,
      "down": 2,
      "challenged": 0
     }
@@ -2410,7 +2413,7 @@
    "latency_30d": {
     "p50": "≤2000 ms",
     "p95": "≤2000 ms",
-    "mean_ms": 1398
+    "mean_ms": 1397
    }
   },
   {
@@ -2422,56 +2425,56 @@
    "parent": null,
    "group": "Legacy tools",
    "state": "up",
-   "since": "2026-12-18T20:41:39Z",
+   "since": "2026-12-19T23:15:25Z",
    "reason": "ok",
    "code": 200,
    "error": null,
    "first_seen": "2026-10-27T09:19:14Z",
-   "last_checked": "2026-12-18T23:55:43Z",
+   "last_checked": "2026-12-19T23:55:24Z",
    "final_url": "https://biocomputingup.it",
    "url_review": false,
    "tls_warning": null,
    "windows": {
     "today": {
-     "uptime": 0.9204545454545454,
+     "uptime": 0.9139784946236559,
      "coverage": 1.0,
-     "checks": 88,
-     "down": 7,
+     "checks": 93,
+     "down": 8,
      "challenged": 0
     },
     "7d": {
-     "uptime": 0.9509632224168126,
+     "uptime": 0.938671209540034,
      "coverage": 1.0,
-     "checks": 571,
-     "down": 28,
+     "checks": 587,
+     "down": 36,
      "challenged": 0
     },
     "30d": {
-     "uptime": 0.9865251122907309,
+     "uptime": 0.983319772172498,
      "coverage": 1.0,
-     "checks": 2449,
-     "down": 33,
+     "checks": 2458,
+     "down": 41,
      "challenged": 0
     },
     "90d": {
-     "uptime": 0.9915665729619217,
+     "uptime": 0.989765351972042,
      "coverage": 1.0,
-     "checks": 3913,
-     "down": 33,
+     "checks": 4006,
+     "down": 41,
      "challenged": 0
     },
     "365d": {
-     "uptime": 0.9915665729619217,
+     "uptime": 0.989765351972042,
      "coverage": 1.0,
-     "checks": 3913,
-     "down": 33,
+     "checks": 4006,
+     "down": 41,
      "challenged": 0
     }
    },
    "latency_30d": {
     "p50": "≤5000 ms",
     "p95": "≤10000 ms",
-    "mean_ms": 2828
+    "mean_ms": 2887
    }
   },
   {
@@ -2488,7 +2491,7 @@
    "code": 200,
    "error": null,
    "first_seen": "2026-10-27T09:19:14Z",
-   "last_checked": "2026-12-18T23:55:41Z",
+   "last_checked": "2026-12-19T23:55:21Z",
    "final_url": "http://old.protein.bio.unipd.it/raphael/",
    "url_review": false,
    "tls_warning": null,
@@ -2496,35 +2499,35 @@
     "today": {
      "uptime": 1.0,
      "coverage": 1.0,
-     "checks": 88,
+     "checks": 93,
      "down": 0,
      "challenged": 0
     },
     "7d": {
      "uptime": 1.0,
      "coverage": 1.0,
-     "checks": 571,
+     "checks": 587,
      "down": 0,
      "challenged": 0
     },
     "30d": {
-     "uptime": 0.9991833401388321,
+     "uptime": 0.9991863303498779,
      "coverage": 1.0,
-     "checks": 2449,
+     "checks": 2458,
      "down": 2,
      "challenged": 0
     },
     "90d": {
-     "uptime": 0.9994888832098134,
+     "uptime": 0.9995007488766849,
      "coverage": 1.0,
-     "checks": 3913,
+     "checks": 4006,
      "down": 2,
      "challenged": 0
     },
     "365d": {
-     "uptime": 0.9994888832098134,
+     "uptime": 0.9995007488766849,
      "coverage": 1.0,
-     "checks": 3913,
+     "checks": 4006,
      "down": 2,
      "challenged": 0
     }
@@ -2532,7 +2535,7 @@
    "latency_30d": {
     "p50": "≤2000 ms",
     "p95": "≤2000 ms",
-    "mean_ms": 1363
+    "mean_ms": 1361
    }
   },
   {
@@ -2549,7 +2552,7 @@
    "code": 200,
    "error": null,
    "first_seen": "2026-10-27T09:19:14Z",
-   "last_checked": "2026-12-18T23:55:41Z",
+   "last_checked": "2026-12-19T23:55:21Z",
    "final_url": "http://old.protein.bio.unipd.it/repeatsdb-lite/",
    "url_review": false,
    "tls_warning": null,
@@ -2557,35 +2560,35 @@
     "today": {
      "uptime": 1.0,
      "coverage": 1.0,
-     "checks": 88,
+     "checks": 93,
      "down": 0,
      "challenged": 0
     },
     "7d": {
      "uptime": 1.0,
      "coverage": 1.0,
-     "checks": 571,
+     "checks": 587,
      "down": 0,
      "challenged": 0
     },
     "30d": {
-     "uptime": 0.9995916700694161,
+     "uptime": 0.999593165174939,
      "coverage": 1.0,
-     "checks": 2449,
+     "checks": 2458,
      "down": 1,
      "challenged": 0
     },
     "90d": {
-     "uptime": 0.9997444416049067,
+     "uptime": 0.9997503744383425,
      "coverage": 1.0,
-     "checks": 3913,
+     "checks": 4006,
      "down": 1,
      "challenged": 0
     },
     "365d": {
-     "uptime": 0.9997444416049067,
+     "uptime": 0.9997503744383425,
      "coverage": 1.0,
-     "checks": 3913,
+     "checks": 4006,
      "down": 1,
      "challenged": 0
     }
@@ -2610,7 +2613,7 @@
    "code": 200,
    "error": null,
    "first_seen": "2026-10-27T09:19:14Z",
-   "last_checked": "2026-12-18T23:55:41Z",
+   "last_checked": "2026-12-19T23:55:22Z",
    "final_url": "http://old.protein.bio.unipd.it/rubi/",
    "url_review": false,
    "tls_warning": null,
@@ -2618,35 +2621,35 @@
     "today": {
      "uptime": 1.0,
      "coverage": 1.0,
-     "checks": 88,
+     "checks": 93,
      "down": 0,
      "challenged": 0
     },
     "7d": {
      "uptime": 1.0,
      "coverage": 1.0,
-     "checks": 571,
+     "checks": 587,
      "down": 0,
      "challenged": 0
     },
     "30d": {
-     "uptime": 0.9991833401388321,
+     "uptime": 0.9991863303498779,
      "coverage": 1.0,
-     "checks": 2449,
+     "checks": 2458,
      "down": 2,
      "challenged": 0
     },
     "90d": {
-     "uptime": 0.9994888832098134,
+     "uptime": 0.9995007488766849,
      "coverage": 1.0,
-     "checks": 3913,
+     "checks": 4006,
      "down": 2,
      "challenged": 0
     },
     "365d": {
-     "uptime": 0.9994888832098134,
+     "uptime": 0.9995007488766849,
      "coverage": 1.0,
-     "checks": 3913,
+     "checks": 4006,
      "down": 2,
      "challenged": 0
     }
@@ -2671,7 +2674,7 @@
    "code": 200,
    "error": null,
    "first_seen": "2026-10-27T09:19:14Z",
-   "last_checked": "2026-12-18T23:55:41Z",
+   "last_checked": "2026-12-19T23:55:21Z",
    "final_url": "http://old.protein.bio.unipd.it/soda/",
    "url_review": false,
    "tls_warning": null,
@@ -2679,35 +2682,35 @@
     "today": {
      "uptime": 1.0,
      "coverage": 1.0,
-     "checks": 88,
+     "checks": 93,
      "down": 0,
      "challenged": 0
     },
     "7d": {
      "uptime": 1.0,
      "coverage": 1.0,
-     "checks": 571,
+     "checks": 587,
      "down": 0,
      "challenged": 0
     },
     "30d": {
-     "uptime": 0.9995916700694161,
+     "uptime": 0.999593165174939,
      "coverage": 1.0,
-     "checks": 2449,
+     "checks": 2458,
      "down": 1,
      "challenged": 0
     },
     "90d": {
-     "uptime": 0.9997444416049067,
+     "uptime": 0.9997503744383425,
      "coverage": 1.0,
-     "checks": 3913,
+     "checks": 4006,
      "down": 1,
      "challenged": 0
     },
     "365d": {
-     "uptime": 0.9997444416049067,
+     "uptime": 0.9997503744383425,
      "coverage": 1.0,
-     "checks": 3913,
+     "checks": 4006,
      "down": 1,
      "challenged": 0
     }
@@ -2715,18 +2718,18 @@
    "latency_30d": {
     "p50": "≤2000 ms",
     "p95": "≤2000 ms",
-    "mean_ms": 1228
+    "mean_ms": 1226
    }
   }
  ],
  "activity": {
-  "generated": "2026-12-18T23:55:43Z",
+  "generated": "2026-12-19T23:55:25Z",
   "repos": {
    "mobidb": {
     "name": "MobiDB",
     "repo": "BioComputingUP/mobidb-ui",
     "error": "404: repository not found or private; the token cannot read it (set the ACTIVITY_TOKEN secret)",
-    "fetched_at": "2026-12-18T23:55:43Z",
+    "fetched_at": "2026-12-19T23:55:25Z",
     "freshness": "unknown"
    },
    "ped": {
@@ -2744,7 +2747,7 @@
      "url": "https://github.com/BioComputingUP/ped5-ui/commit/40b2996038ee81412725d4737d6e4d3f67f287a3"
     },
     "error": null,
-    "fetched_at": "2026-12-18T23:55:43Z",
+    "fetched_at": "2026-12-19T23:55:25Z",
     "freshness": "quiet"
    },
    "apicuron": {
@@ -2762,21 +2765,21 @@
      "url": "https://github.com/BioComputingUP/apicuron/commit/88a63600ce6fd3d4ebc00f4e7dbbbdc5343eadef"
     },
     "error": null,
-    "fetched_at": "2026-12-18T23:55:43Z",
+    "fetched_at": "2026-12-19T23:55:25Z",
     "freshness": "active"
    },
    "ring": {
     "name": "RING",
     "repo": "BioComputingUP/ring-ui",
     "error": "404: repository not found or private; the token cannot read it (set the ACTIVITY_TOKEN secret)",
-    "fetched_at": "2026-12-18T23:55:43Z",
+    "fetched_at": "2026-12-19T23:55:25Z",
     "freshness": "unknown"
    },
    "biocomputingup": {
     "name": "BioComputing UP website",
     "repo": "BioComputingUP/bup-ui",
     "error": "404: repository not found or private; the token cannot read it (set the ACTIVITY_TOKEN secret)",
-    "fetched_at": "2026-12-18T23:55:43Z",
+    "fetched_at": "2026-12-19T23:55:25Z",
     "freshness": "unknown"
    },
    "nto-registry": {
@@ -2794,14 +2797,14 @@
      "url": "https://github.com/BioComputingUP/nto-registry/commit/90578813a42b509c956b8ddfe0a72f05351166fd"
     },
     "error": null,
-    "fetched_at": "2026-12-18T23:55:43Z",
+    "fetched_at": "2026-12-19T23:55:25Z",
     "freshness": "quiet"
    },
    "dome-ml": {
     "name": "DOME-ML website",
     "repo": "BioComputingUP/dome-ml-ui",
     "error": "404: repository not found or private; the token cannot read it (set the ACTIVITY_TOKEN secret)",
-    "fetched_at": "2026-12-18T23:55:43Z",
+    "fetched_at": "2026-12-19T23:55:25Z",
     "freshness": "unknown"
    },
    "dome-registry": {
@@ -2819,7 +2822,7 @@
      "url": "https://github.com/BioComputingUP/dome-registry/commit/69c8bdc172043fb67631858522f75e6bccebf960"
     },
     "error": null,
-    "fetched_at": "2026-12-18T23:55:43Z",
+    "fetched_at": "2026-12-19T23:55:25Z",
     "freshness": "active"
    },
    "dome-copilot": {
@@ -2837,14 +2840,14 @@
      "url": "https://github.com/IFCA-Advanced-Computing/dome-copilot/commit/e157c7b56b2ef326dd9b3523b270591ba65a3542"
     },
     "error": "404: repository not found or private; the token cannot read it (set the ACTIVITY_TOKEN secret)",
-    "fetched_at": "2026-12-18T23:55:43Z",
+    "fetched_at": "2026-12-19T23:55:25Z",
     "freshness": "quiet"
    },
    "osai": {
     "name": "OSAI",
     "repo": "BioComputingUP/dome-ml-osai-ui",
     "error": "404: repository not found or private; the token cannot read it (set the ACTIVITY_TOKEN secret)",
-    "fetched_at": "2026-12-18T23:55:43Z",
+    "fetched_at": "2026-12-19T23:55:25Z",
     "freshness": "unknown"
    },
    "dome-observatory": {
@@ -2862,7 +2865,7 @@
      "url": "https://github.com/BioComputingUP/dome-ml-observatory/commit/d24725e16c4533f53aaa906ab3e675320a2369a2"
     },
     "error": null,
-    "fetched_at": "2026-12-18T23:55:43Z",
+    "fetched_at": "2026-12-19T23:55:25Z",
     "freshness": "active"
    }
   }
