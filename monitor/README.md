@@ -33,7 +33,7 @@ by hand.
 The [`monitor-check`](../.github/workflows/monitor-check.yml) workflow runs these steps in order:
 
 1. [`scripts/check.py`](scripts/check.py) sends a `GET` to every website and API in
-   [`resources.yml`](resources.yml). It follows redirects and uses a 10 s connect and 20 s read
+   [`resources.yml`](resources.yml). It follows redirects and uses a 20 s connect and 40 s read
    timeout. It reads the first 64 KB of a website and up to 5 MB of an API. Failures are
    checked again 30 s later.
 2. [`scripts/activity.py`](scripts/activity.py) makes two GitHub API calls for each `repo:`.

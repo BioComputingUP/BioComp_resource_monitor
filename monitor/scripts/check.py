@@ -49,8 +49,8 @@ from common import (DEFAULT_CONFIG, INTERVAL_MINUTES, RECENT_RUNS_HOURS,  # noqa
 
 MAX_BODY_BYTES = 64 * 1024
 MAX_API_BODY_BYTES = 5 * 1024 * 1024   # an API's JSON must be read whole to be parsed
-CONNECT_TIMEOUT = 10
-READ_TIMEOUT = 20
+CONNECT_TIMEOUT = 20
+READ_TIMEOUT = 40
 MAX_TOTAL_SECONDS = 40
 
 CF_CHALLENGE = re.compile(r"<title>\s*Just a moment\.\.\.\s*</title>|/cdn-cgi/challenge-platform/", re.I)
