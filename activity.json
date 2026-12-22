@@ -1,10 +1,10 @@
 {
- "generated": "2026-12-21T23:55:27Z",
+ "generated": "2026-12-22T23:57:37Z",
  "repos": {
   "mobidb": {
    "repo": "BioComputingUP/mobidb-ui",
    "error": "404: repository not found or private; the token cannot read it (set the ACTIVITY_TOKEN secret)",
-   "fetched_at": "2026-12-21T23:55:27Z",
+   "fetched_at": "2026-12-22T23:57:37Z",
    "freshness": "unknown"
   },
   "ped": {
@@ -21,36 +21,36 @@
     "url": "https://github.com/BioComputingUP/ped5-ui/commit/40b2996038ee81412725d4737d6e4d3f67f287a3"
    },
    "error": null,
-   "fetched_at": "2026-12-21T23:55:27Z",
+   "fetched_at": "2026-12-22T23:57:37Z",
    "freshness": "quiet"
   },
   "apicuron": {
    "repo": "BioComputingUP/apicuron",
    "html_url": "https://github.com/BioComputingUP/apicuron",
    "default_branch": "master",
-   "pushed_at": "2026-12-18T17:13:28Z",
+   "pushed_at": "2026-12-22T11:20:27Z",
    "archived": false,
    "last_commit": {
-    "sha": "88a63600ce6fd3d4ebc00f4e7dbbbdc5343eadef",
-    "date": "2026-12-18T17:13:28Z",
-    "author": "Mehdi Zoubiri",
-    "message": "Merge pull request #44 from BioComputingUP/hotfix/about-funding-and-preservation",
-    "url": "https://github.com/BioComputingUP/apicuron/commit/88a63600ce6fd3d4ebc00f4e7dbbbdc5343eadef"
+    "sha": "98560762d6422610051c606e6ff992132232d7e2",
+    "date": "2026-12-22T11:19:30Z",
+    "author": "Adel Bouhraoua",
+    "message": "fix(widget): call the APICURON API instead of the embedding page's origin",
+    "url": "https://github.com/BioComputingUP/apicuron/commit/98560762d6422610051c606e6ff992132232d7e2"
    },
    "error": null,
-   "fetched_at": "2026-12-21T23:55:27Z",
+   "fetched_at": "2026-12-22T23:57:37Z",
    "freshness": "active"
   },
   "ring": {
    "repo": "BioComputingUP/ring-ui",
    "error": "404: repository not found or private; the token cannot read it (set the ACTIVITY_TOKEN secret)",
-   "fetched_at": "2026-12-21T23:55:27Z",
+   "fetched_at": "2026-12-22T23:57:37Z",
    "freshness": "unknown"
   },
   "biocomputingup": {
    "repo": "BioComputingUP/bup-ui",
    "error": "404: repository not found or private; the token cannot read it (set the ACTIVITY_TOKEN secret)",
-   "fetched_at": "2026-12-21T23:55:27Z",
+   "fetched_at": "2026-12-22T23:57:37Z",
    "freshness": "unknown"
   },
   "nto-registry": {
@@ -67,13 +67,13 @@
     "url": "https://github.com/BioComputingUP/nto-registry/commit/90578813a42b509c956b8ddfe0a72f05351166fd"
    },
    "error": null,
-   "fetched_at": "2026-12-21T23:55:27Z",
+   "fetched_at": "2026-12-22T23:57:37Z",
    "freshness": "quiet"
   },
   "dome-ml": {
    "repo": "BioComputingUP/dome-ml-ui",
    "error": "404: repository not found or private; the token cannot read it (set the ACTIVITY_TOKEN secret)",
-   "fetched_at": "2026-12-21T23:55:27Z",
+   "fetched_at": "2026-12-22T23:57:37Z",
    "freshness": "unknown"
   },
   "dome-registry": {
@@ -90,7 +90,7 @@
     "url": "https://github.com/BioComputingUP/dome-registry/commit/69c8bdc172043fb67631858522f75e6bccebf960"
    },
    "error": null,
-   "fetched_at": "2026-12-21T23:55:27Z",
+   "fetched_at": "2026-12-22T23:57:37Z",
    "freshness": "active"
   },
   "dome-copilot": {
@@ -107,13 +107,13 @@
     "url": "https://github.com/IFCA-Advanced-Computing/dome-copilot/commit/e157c7b56b2ef326dd9b3523b270591ba65a3542"
    },
    "error": "404: repository not found or private; the token cannot read it (set the ACTIVITY_TOKEN secret)",
-   "fetched_at": "2026-12-21T23:55:27Z",
+   "fetched_at": "2026-12-22T23:57:37Z",
    "freshness": "quiet"
   },
   "osai": {
    "repo": "BioComputingUP/dome-ml-osai-ui",
    "error": "404: repository not found or private; the token cannot read it (set the ACTIVITY_TOKEN secret)",
-   "fetched_at": "2026-12-21T23:55:27Z",
+   "fetched_at": "2026-12-22T23:57:37Z",
    "freshness": "unknown"
   },
   "dome-observatory": {
@@ -130,7 +130,7 @@
     "url": "https://github.com/BioComputingUP/dome-ml-observatory/commit/d24725e16c4533f53aaa906ab3e675320a2369a2"
    },
    "error": null,
-   "fetched_at": "2026-12-21T23:55:27Z",
+   "fetched_at": "2026-12-22T23:57:37Z",
    "freshness": "active"
   }
  }
