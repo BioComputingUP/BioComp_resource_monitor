@@ -208,11 +208,6 @@ resources:
   group: Legacy tools
   url: http://old.protein.bio.unipd.it/neemo/
   enabled: true
-- id: pasta2
-  name: PASTA 2.0
-  group: Legacy tools
-  url: http://old.protein.bio.unipd.it/pasta2/
-  enabled: true
 - id: raphael
   name: RAPHAEL
   group: Legacy tools
