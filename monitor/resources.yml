@@ -120,8 +120,8 @@ resources:
   group: Web tools
   url: https://inga.bio.unipd.it/
   enabled: true
-- id: bluues-bup
-  name: BLUUES
+- id: bluues
+  name: Bluues
   group: Web tools
   url: https://bluues.biocomputingup.it/
   enabled: true
@@ -189,11 +189,6 @@ resources:
   name: Align2
   group: Legacy tools
   url: http://old.protein.bio.unipd.it/align2/
-  enabled: true
-- id: bluues
-  name: BLUUES
-  group: Legacy tools
-  url: http://old.protein.bio.unipd.it/bluues/
   enabled: true
 - id: fells
   name: FELLS
