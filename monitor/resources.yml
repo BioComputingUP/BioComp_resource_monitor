@@ -120,7 +120,7 @@ resources:
   group: Web tools
   url: https://inga.bio.unipd.it/
   enabled: true
-- id: bluues
+- id: bluues-bup
   name: Bluues
   group: Web tools
   url: https://bluues.biocomputingup.it/
